@@ -364,8 +364,19 @@ export function createGraph(app) {
       const cx = nodes.reduce((a, n) => a + n.x, 0) / N, cy = nodes.reduce((a, n) => a + n.y, 0) / N, cz = nodes.reduce((a, n) => a + n.z, 0) / N;
       buildAmbient(Math.max(...nodes.map(n => Math.hypot(n.x - cx, n.y - cy, n.z - cz))));
       state.ready = true;
-      fitAll(0);
-      cb();
+      // The fit measures the nodes' 3D objects, which the library only creates on the first frames it draws.
+      // Fitting right away measured nothing but the centre and put the camera inside the middle node.
+      const fitWhenDrawn = (tries = 0) => requestAnimationFrame(() => {
+        if (nodes.some(n => !isHidden(n) && !n.__g) && tries < 30) return fitWhenDrawn(tries + 1);
+        nodes.forEach(n => { if (n.__g) n.__g.position.set(n.x, n.y, n.z); });
+        Graph.scene().updateMatrixWorld(true);
+        fitAll(0);
+        const target = Graph.controls().target;                          // then move in toward the centre
+        cam.position.sub(target).multiplyScalar(CAMERA.startDistance).add(target);
+        panBy(el.clientWidth * CAMERA.startOffset.x, el.clientHeight * CAMERA.startOffset.y);
+        cb();
+      });
+      fitWhenDrawn();
     });
   }
 
