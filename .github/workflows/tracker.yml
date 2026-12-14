@@ -14,10 +14,6 @@ permissions:
   contents: read
   issues: write
 
-concurrency:
-  group: tracker
-  cancel-in-progress: true
-
 jobs:
   update:
     runs-on: ubuntu-latest
