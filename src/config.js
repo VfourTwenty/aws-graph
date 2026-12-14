@@ -64,6 +64,8 @@ export const AMBIENT = { near: 0.15, far: 1.6, minAlpha: 0.055, maxAlpha: 0.34, 
 export const CAMERA = {
   flyMs: 1400,
   fitMs: 1200,
+  startDistance: 0.45,   // first view: this fraction of the "fit everything" distance (1 = whole graph, smaller = closer)
+  startOffset: { x: 0.15, y: 0 },   // first view slid by this fraction of the screen: +x = look further right, +y = further down
   focusSpread: 2.6,      // camera distance = farthest neighbour × this
   minDistance: 80,
   maxDistance: 520,

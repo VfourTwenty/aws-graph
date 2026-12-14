@@ -87,5 +87,5 @@ export function createPage(app) {
     app.show(m); open(m);
   });
 
-  return { open, close };
+  return { open, close, current: () => current };
 }

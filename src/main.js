@@ -58,18 +58,23 @@ async function start() {
     const h = location.hash.slice(1);
     if (h.startsWith('about-')) {
       const n = model.bySlug[h.slice(6)];
-      if (n) { if (n !== state.selected) app.show(n); app.page.open(n); }
+      if (n) { if (n !== state.selected) app.show(n); if (app.page.current() !== n) app.page.open(n); }
       return;
     }
     if (state.pageOpen) app.page.close(true);
     const n = model.bySlug[h];
     if (n && n !== state.selected) app.show(n);
   };
+  // a #about-<slug> link opens its page right away; the graph behind it selects the service once laid out
+  const early = location.hash.startsWith('#about-') && model.bySlug[location.hash.slice(7)];
+  if (early) app.page.open(early);
+  document.documentElement.classList.remove('boot-page');
   app.graph.onReady(() => setTimeout(fromHash, 300));
   window.addEventListener('hashchange', fromHash);
 }
 
 start().catch(e => {
+  document.documentElement.classList.remove('boot-page');
   console.error(e);
   document.getElementById('graph').innerHTML = `<p class="load-error">Could not load the graph: ${e.message}</p>`;
 });
