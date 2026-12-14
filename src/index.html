@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>AWS Service Graph</title>
+<title>AWS Graph</title>
 <meta name="description" content="3D graph of AWS services and how they connect, with exam tags, study notes and service characters.">
 <meta name="data-url" content="%DATA_URL%">
 <link rel="stylesheet" href="%APP_CSS%">
@@ -12,7 +12,7 @@ if (location.hash.indexOf('#about-') === 0) document.documentElement.classList.a
 </head>
 <body>
 <div id="graph"></div>
-<div class="hint">Click a service · drag to rotate · scroll to zoom · Shift + scroll to pan · / to search · Esc to clear</div>
+<div class="hint">Drag to rotate · scroll to zoom · Shift + scroll to pan</div>
 <div id="tools"><div class="tool" id="tSearch"><button class="ico" title="Search ( / )"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.6-3.6"/></svg></button>
   <div class="body"><input id="q" type="text" autocomplete="off" spellcheck="false" placeholder="Search AWS services"></div></div>
 <div class="tool" id="tFilter"><button class="ico" title="Filter categories"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16l-6 7.5V19l-4 1.5v-8z"/></svg></button>
@@ -21,7 +21,7 @@ if (location.hash.indexOf('#about-') === 0) document.documentElement.classList.a
 <div id="results"></div>
 <button class="rb" id="clear" title="Deselect (Esc)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
 <button class="rb" id="fit" title="Fit all"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
-<div class="mark">AWS <span>Service Graph</span><b class="cnt" id="nodeCount"></b></div>
+<div class="mark">AWS <span>Graph</span><b class="cnt" id="nodeCount"></b></div>
 <section id="page" aria-label="Service page">
   <button id="pgClose" title="Back to the graph (Esc)">×</button>
   <div class="pg-left"></div>
