@@ -3,7 +3,8 @@
 // so nobody edits the table by hand: a box ticks when the art is merged.
 //
 //   node scripts/tracker.mjs [--issues issues.json] [--repo owner/name]
-//   issues.json: `gh issue list --state open --json number,title,labels` (links open issues to their service)
+//   issues.json: `gh issue list --state all --json number,title,labels,state,stateReason`
+//   (links each service to its art issues: open ones, and closed ones that were completed)
 import fs from 'node:fs';
 import { loadSource } from './lib/services.mjs';
 
@@ -11,6 +12,8 @@ const arg = name => { const i = process.argv.indexOf(name); return i > 0 ? proce
 const issues = arg('--issues') ? JSON.parse(fs.readFileSync(arg('--issues'), 'utf8')) : [];
 const repo = arg('--repo') || process.env.GITHUB_REPOSITORY || 'VfourTwenty/aws-graph';
 const hasLabel = (issue, name) => (issue.labels || []).some(l => (l.name || l) === name);
+const isOpen = i => !i.state || i.state === 'OPEN';
+const isDone = i => i.state === 'CLOSED' && i.stateReason === 'COMPLETED';   // "not planned" closes are left out
 
 const { categories, services } = loadSource();
 const list = services.filter(s => s.service).map(s => ({
@@ -22,11 +25,11 @@ const list = services.filter(s => s.service).map(s => ({
 const byLength = [...list].sort((a, b) => b.name.length - a.name.length);
 const esc = s => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 const issueOf = {};
-for (const issue of issues.filter(i => hasLabel(i, 'art'))) {
+for (const issue of issues.filter(i => hasLabel(i, 'art') && (isOpen(i) || isDone(i)))) {
   const hit = byLength.find(s => new RegExp(`(^|[^A-Za-z0-9])${esc(s.name)}([^A-Za-z0-9]|$)`, 'i').test(issue.title));
   if (hit) (issueOf[hit.slug] ||= []).push(issue.number);
 }
-const requested = issues.filter(i => hasLabel(i, 'new service'));
+const requested = issues.filter(i => hasLabel(i, 'new service') && isOpen(i));
 
 const box = on => (on ? '✅' : '⬜');
 const done = list.filter(s => s.full).length, busts = list.filter(s => s.bust).length;

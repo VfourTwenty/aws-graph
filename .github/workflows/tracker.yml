@@ -32,7 +32,7 @@ jobs:
             echo "::error::No issue with the 'tracker' label. Create the issue once by hand (any title, label 'tracker'), then re-run this workflow."
             exit 1
           fi
-          gh issue list --state open --limit 500 --json number,title,labels > "$RUNNER_TEMP/issues.json"
+          gh issue list --state all --limit 1000 --json number,title,labels,state,stateReason > "$RUNNER_TEMP/issues.json"
           node scripts/tracker.mjs --issues "$RUNNER_TEMP/issues.json" --repo "$GH_REPO" > "$RUNNER_TEMP/tracker.md"
           gh issue edit "$n" --body-file "$RUNNER_TEMP/tracker.md"
           echo "Updated tracker #$n"
