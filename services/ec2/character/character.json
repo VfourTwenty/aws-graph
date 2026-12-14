@@ -1,0 +1,38 @@
+{
+  "name": "EC2-chan",
+  "accent": "#ff9a3d",
+  "full": {
+    "image": "full.webp",
+    "mask": "full-mask.webp",
+    "pivotY": 0,
+    "hairAmp": 1
+  },
+  "bust": {
+    "image": "bust.webp",
+    "mask": "bust-mask.webp",
+    "pivotY": 0,
+    "hairAmp": 1
+  },
+  "traits": [
+    {
+      "detail": "Helmet with a chip",
+      "meaning": "EC2 = virtual servers; pick an instance type (CPU / RAM / network); billed while running"
+    },
+    {
+      "detail": "Closed eyes, moon pin + morning stretch",
+      "meaning": "Hibernate: RAM saved to the encrypted root EBS volume, so she wakes up fast without re-booting the OS; RAM < 150 GB, max 60 days"
+    },
+    {
+      "detail": "Box with three green lights",
+      "meaning": "status checks: system (fix: stop/start → new host), instance (fix: reboot), attached EBS; a CloudWatch \"recover\" alarm keeps the same IPs + EIP"
+    },
+    {
+      "detail": "Dial on the helmet",
+      "meaning": "change instance type: stop → change → start (EBS-backed only)"
+    },
+    {
+      "detail": "Two hairpins side by side",
+      "meaning": "placement groups: cluster (packed in one AZ, low latency) vs spread (max 7 per AZ) vs partition (racks; Kafka, Cassandra)"
+    }
+  ]
+}
