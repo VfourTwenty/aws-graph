@@ -1,0 +1,47 @@
+{
+  "name": "EventBridge",
+  "category": "appint",
+  "exams": [
+    "soa-c03"
+  ],
+  "description": "Event buses (default, partner, custom): schedule or pattern rules → targets; archive & replay, Pipes, retries (24 h / 185) + DLQ, cross-account.",
+  "icon": {
+    "file": "eventbridge.svg",
+    "kind": "service",
+    "color": "#E7157B"
+  },
+  "links": [
+    {
+      "to": "lambda",
+      "label": "rule (cron / rate schedule or event pattern) invokes"
+    },
+    {
+      "to": "sns",
+      "label": "rule publishes to"
+    },
+    {
+      "to": "sqs",
+      "label": "rule sends to"
+    },
+    {
+      "to": "step-functions",
+      "label": "rule starts"
+    },
+    {
+      "to": "systems-manager",
+      "label": "rule runs Automation / Run Command in"
+    },
+    {
+      "to": "kinesis-data-streams",
+      "label": "rule sends to"
+    },
+    {
+      "to": "eventbridge",
+      "label": "sends events cross-account to the bus (resource-based policy) of"
+    },
+    {
+      "to": "ecs",
+      "label": "rule runs tasks on"
+    }
+  ]
+}

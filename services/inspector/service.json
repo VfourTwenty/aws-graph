@@ -1,0 +1,39 @@
+{
+  "name": "Inspector",
+  "category": "sec",
+  "exams": [
+    "soa-c03"
+  ],
+  "description": "Automated vulnerability scanning for EC2, ECR and Lambda.",
+  "icon": {
+    "file": "inspector.svg",
+    "kind": "service",
+    "color": "#DD344C"
+  },
+  "links": [
+    {
+      "to": "ec2",
+      "label": "scans for CVEs"
+    },
+    {
+      "to": "lambda",
+      "label": "scans"
+    },
+    {
+      "to": "ecr",
+      "label": "scans container images in"
+    },
+    {
+      "to": "eventbridge",
+      "label": "sends findings to"
+    },
+    {
+      "to": "systems-manager",
+      "label": "scans EC2 via the SSM agent of"
+    },
+    {
+      "to": "security-hub",
+      "label": "sends findings to"
+    }
+  ]
+}

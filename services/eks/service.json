@@ -1,0 +1,51 @@
+{
+  "name": "EKS",
+  "category": "containers",
+  "exams": [
+    "soa-c03"
+  ],
+  "description": "Managed Kubernetes on AWS.",
+  "icon": {
+    "file": "eks.svg",
+    "kind": "service",
+    "color": "#ED7100"
+  },
+  "links": [
+    {
+      "to": "ec2",
+      "label": "runs pods on worker nodes (managed node groups / self-managed, On-Demand or Spot) of"
+    },
+    {
+      "to": "auto-scaling",
+      "label": "node groups are ASGs; Cluster Autoscaler scales"
+    },
+    {
+      "to": "ecr",
+      "label": "pulls container images from"
+    },
+    {
+      "to": "ebs",
+      "label": "CSI driver provisions volumes from"
+    },
+    {
+      "to": "efs",
+      "label": "CSI driver mounts (works with Fargate)"
+    },
+    {
+      "to": "fsx",
+      "label": "CSI driver mounts Lustre / NetApp ONTAP from"
+    },
+    {
+      "to": "cloudwatch-logs",
+      "label": "sends control plane logs (api, audit, authenticator, controllerManager, scheduler) + node/pod logs (Fluent Bit) to"
+    },
+    {
+      "to": "elastic-load-balancer",
+      "label": "exposes Kubernetes services through"
+    },
+    {
+      "to": "subnet",
+      "label": "runs worker nodes in private"
+    }
+  ]
+}

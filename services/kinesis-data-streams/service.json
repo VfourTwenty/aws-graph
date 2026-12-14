@@ -1,0 +1,23 @@
+{
+  "name": "Kinesis Data Streams",
+  "category": "analytics",
+  "exams": [
+    "soa-c03"
+  ],
+  "description": "Real-time data stream; CloudWatch Logs subscription and cross-account log destination, EventBridge target.",
+  "icon": {
+    "file": "kinesis-data-streams.svg",
+    "kind": "service",
+    "color": "#8C4FFF"
+  },
+  "links": [
+    {
+      "to": "kinesis-data-firehose",
+      "label": "feeds (multi-account log aggregation → S3)"
+    },
+    {
+      "to": "lambda",
+      "label": "triggers"
+    }
+  ]
+}

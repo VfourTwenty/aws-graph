@@ -1,0 +1,23 @@
+{
+  "name": "Cost & Usage Report",
+  "category": "finops",
+  "exams": [
+    "soa-c03"
+  ],
+  "description": "The most detailed cost and usage data (CUR).",
+  "icon": {
+    "file": "cost-usage-report.svg",
+    "kind": "service",
+    "color": "#7AA116"
+  },
+  "links": [
+    {
+      "to": "cost-explorer",
+      "label": "is the most detailed line-item version of the data in"
+    },
+    {
+      "to": "s3",
+      "label": "exports daily reports to"
+    }
+  ]
+}

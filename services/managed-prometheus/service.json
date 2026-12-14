@@ -1,0 +1,19 @@
+{
+  "name": "Managed Prometheus",
+  "category": "mgmt",
+  "exams": [
+    "soa-c03"
+  ],
+  "description": "Serverless Prometheus-compatible monitoring for container metrics.",
+  "icon": {
+    "file": "managed-prometheus.svg",
+    "kind": "service",
+    "color": "#E7157B"
+  },
+  "links": [
+    {
+      "to": "eks",
+      "label": "collects container metrics (PromQL) from"
+    }
+  ]
+}

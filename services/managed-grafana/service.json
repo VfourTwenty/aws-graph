@@ -1,0 +1,31 @@
+{
+  "name": "Managed Grafana",
+  "category": "mgmt",
+  "exams": [
+    "soa-c03"
+  ],
+  "description": "Fully managed Grafana workspaces for dashboards.",
+  "icon": {
+    "file": "managed-grafana.svg",
+    "kind": "service",
+    "color": "#E7157B"
+  },
+  "links": [
+    {
+      "to": "managed-prometheus",
+      "label": "builds dashboards on"
+    },
+    {
+      "to": "cloudwatch-metrics",
+      "label": "visualizes"
+    },
+    {
+      "to": "x-ray",
+      "label": "visualizes traces from"
+    },
+    {
+      "to": "opensearch",
+      "label": "visualizes"
+    }
+  ]
+}

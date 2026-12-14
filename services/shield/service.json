@@ -1,0 +1,39 @@
+{
+  "name": "Shield",
+  "category": "sec",
+  "exams": [
+    "soa-c03"
+  ],
+  "description": "DDoS protection: Standard (free) and Advanced.",
+  "icon": {
+    "file": "shield.svg",
+    "kind": "service",
+    "color": "#DD344C"
+  },
+  "links": [
+    {
+      "to": "cloudfront",
+      "label": "protects from DDoS"
+    },
+    {
+      "to": "route-53",
+      "label": "protects from DDoS"
+    },
+    {
+      "to": "global-accelerator",
+      "label": "protects from DDoS"
+    },
+    {
+      "to": "elastic-load-balancer",
+      "label": "Advanced protects from DDoS"
+    },
+    {
+      "to": "ec2",
+      "label": "Advanced protects (Elastic IPs) from DDoS"
+    },
+    {
+      "to": "waf",
+      "label": "Advanced auto-creates layer-7 mitigation rules in"
+    }
+  ]
+}

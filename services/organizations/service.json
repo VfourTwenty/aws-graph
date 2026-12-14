@@ -1,0 +1,35 @@
+{
+  "name": "Organizations",
+  "category": "mgmt",
+  "exams": [
+    "soa-c03"
+  ],
+  "description": "Global multi-account management with consolidated billing and SCPs.",
+  "icon": {
+    "file": "organizations.svg",
+    "kind": "service",
+    "color": "#E7157B"
+  },
+  "links": [
+    {
+      "to": "cloudtrail",
+      "label": "enables organization-wide trail for"
+    },
+    {
+      "to": "s3",
+      "label": "limits bucket access to org members (aws:PrincipalOrgID) on"
+    },
+    {
+      "to": "iam",
+      "label": "SCPs limit max permissions of (effective = SCP ∩ permission boundary ∩ identity policy)"
+    },
+    {
+      "to": "cloudwatch-logs",
+      "label": "central logging account receives logs from members (pattern)"
+    },
+    {
+      "to": "eventbridge",
+      "label": "tag-policy non-compliance can be monitored with"
+    }
+  ]
+}

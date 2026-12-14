@@ -1,0 +1,27 @@
+{
+  "name": "Service Catalog",
+  "category": "mgmt",
+  "exams": [
+    "soa-c03"
+  ],
+  "description": "Self-service portal of admin-approved products.",
+  "icon": {
+    "file": "service-catalog.svg",
+    "kind": "service",
+    "color": "#E7157B"
+  },
+  "links": [
+    {
+      "to": "cloudformation",
+      "label": "products are templates of"
+    },
+    {
+      "to": "organizations",
+      "label": "shares portfolios + TagOptions across"
+    },
+    {
+      "to": "iam",
+      "label": "controls who can launch portfolios with"
+    }
+  ]
+}

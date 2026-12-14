@@ -1,0 +1,55 @@
+{
+  "name": "AWS Config",
+  "category": "mgmt",
+  "exams": [
+    "soa-c03"
+  ],
+  "description": "Per-Region config history + compliance rules (managed or Lambda); never blocks actions; SSM remediation; aggregators across accounts.",
+  "icon": {
+    "file": "aws-config.svg",
+    "kind": "service",
+    "color": "#E7157B"
+  },
+  "links": [
+    {
+      "to": "eventbridge",
+      "label": "emits compliance-change events to"
+    },
+    {
+      "to": "s3",
+      "label": "delivers configuration snapshots & history to"
+    },
+    {
+      "to": "sns",
+      "label": "streams config changes to"
+    },
+    {
+      "to": "systems-manager",
+      "label": "auto-remediates via SSM Automation in"
+    },
+    {
+      "to": "lambda",
+      "label": "custom rules evaluated by"
+    },
+    {
+      "to": "security-hub",
+      "label": "sends findings to"
+    },
+    {
+      "to": "acm",
+      "label": "acm-certificate-expiration-check rule watches"
+    },
+    {
+      "to": "cloudformation",
+      "label": "detects drift / tracks resources of"
+    },
+    {
+      "to": "ec2",
+      "label": "flags instances launched from non-approved AMIs (NON_COMPLIANT) on"
+    },
+    {
+      "to": "cloudtrail",
+      "label": "shows each resource's API calls from"
+    }
+  ]
+}

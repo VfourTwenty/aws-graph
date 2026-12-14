@@ -1,0 +1,27 @@
+{
+  "name": "NAT Gateway",
+  "category": "net",
+  "exams": [
+    "soa-c03"
+  ],
+  "description": "Lets private subnets reach the internet outbound only. AZ-scoped, lives in a public subnet.",
+  "icon": {
+    "file": "nat-gateway.svg",
+    "kind": "resource",
+    "color": "#8C4FFF"
+  },
+  "links": [
+    {
+      "to": "cloudwatch-metrics",
+      "label": "sends ErrorPortAllocation, bytes, packets to"
+    },
+    {
+      "to": "subnet",
+      "label": "lives in a public"
+    },
+    {
+      "to": "internet-gateway",
+      "label": "sends outbound traffic through"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "name": "RDS",
+  "category": "db",
+  "exams": [
+    "soa-c03"
+  ],
+  "description": "Managed SQL DB (Postgres, MySQL, MariaDB, Oracle, SQL Server, DB2). Multi-AZ = sync HA; read replicas = async read scaling; backups 0–35 days.",
+  "icon": {
+    "file": "rds.svg",
+    "kind": "service",
+    "color": "#C925D1"
+  },
+  "links": [
+    {
+      "to": "cloudwatch-metrics",
+      "label": "sends hypervisor metrics (connections, IOPS, latency, FreeStorageSpace) to; Enhanced Monitoring adds 50+ agent metrics"
+    },
+    {
+      "to": "cloudwatch-logs",
+      "label": "publishes general / audit / error / slow query logs to (metric filter → alarm → SNS)"
+    },
+    {
+      "to": "subnet",
+      "label": "is deployed in DB subnet group across"
+    },
+    {
+      "to": "rds",
+      "label": "Multi-AZ standby / read replica of"
+    },
+    {
+      "to": "s3",
+      "label": "automated backups & snapshots stored in"
+    },
+    {
+      "to": "sns",
+      "label": "event subscriptions notify via"
+    },
+    {
+      "to": "eventbridge",
+      "label": "delivers DB events (state changes, failover…) to"
+    },
+    {
+      "to": "ebs",
+      "label": "stores data on"
+    }
+  ]
+}

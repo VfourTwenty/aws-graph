@@ -1,0 +1,35 @@
+{
+  "name": "Trusted Advisor",
+  "category": "mgmt",
+  "exams": [
+    "soa-c03"
+  ],
+  "description": "Account checks and recommendations in 6 categories.",
+  "icon": {
+    "file": "trusted-advisor.svg",
+    "kind": "service",
+    "color": "#E7157B"
+  },
+  "links": [
+    {
+      "to": "security-hub",
+      "label": "integrates with"
+    },
+    {
+      "to": "cloudwatch-alarms",
+      "label": "ServiceLimitUsage metric triggers"
+    },
+    {
+      "to": "eventbridge",
+      "label": "emits check status to"
+    },
+    {
+      "to": "ec2",
+      "label": "flags idle / underutilized"
+    },
+    {
+      "to": "s3",
+      "label": "flags open bucket permissions of"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "name": "Security Group",
+  "category": "net",
+  "exams": [
+    "soa-c03"
+  ],
+  "description": "Stateful, instance/ENI-level firewall. Allow rules only.",
+  "links": [
+    {
+      "to": "ec2",
+      "label": "filters traffic (stateful) for"
+    },
+    {
+      "to": "rds",
+      "label": "filters traffic for"
+    },
+    {
+      "to": "elastic-load-balancer",
+      "label": "filters traffic for"
+    },
+    {
+      "to": "interface-endpoint",
+      "label": "filters traffic for"
+    },
+    {
+      "to": "efs",
+      "label": "controls NFS access to the mount targets of"
+    }
+  ]
+}

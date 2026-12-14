@@ -1,0 +1,27 @@
+{
+  "name": "Global Accelerator",
+  "category": "net",
+  "exams": [
+    "soa-c03"
+  ],
+  "description": "2 static anycast IPs routing users over the AWS backbone.",
+  "icon": {
+    "file": "global-accelerator.svg",
+    "kind": "service",
+    "color": "#8C4FFF"
+  },
+  "links": [
+    {
+      "to": "elastic-load-balancer",
+      "label": "routes 2 anycast IPs to (ALB/NLB, public or private; health checks + failover)"
+    },
+    {
+      "to": "ec2",
+      "label": "routes 2 anycast IPs to (EC2 / Elastic IP)"
+    },
+    {
+      "to": "waf",
+      "label": "gives a fixed IP in front of an ALB protected by (WAF doesn't support NLB)"
+    }
+  ]
+}

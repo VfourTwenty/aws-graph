@@ -1,0 +1,31 @@
+{
+  "name": "Session Manager",
+  "category": "mgmt",
+  "exams": [
+    "soa-c03"
+  ],
+  "description": "Secure shell to EC2 / on-prem with no SSH keys, bastion or inbound port 22; sessions logged to S3 / CloudWatch Logs.",
+  "icon": {
+    "file": "session-manager.svg",
+    "kind": "resource",
+    "color": "#E7157B"
+  },
+  "links": [
+    {
+      "to": "systems-manager",
+      "label": "is a capability of"
+    },
+    {
+      "to": "ec2",
+      "label": "opens shell (no SSH / port 22) to"
+    },
+    {
+      "to": "cloudwatch-logs",
+      "label": "logs session activity to"
+    },
+    {
+      "to": "s3",
+      "label": "logs session activity to"
+    }
+  ]
+}

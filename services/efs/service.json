@@ -1,0 +1,23 @@
+{
+  "name": "EFS",
+  "category": "storage",
+  "exams": [
+    "soa-c03"
+  ],
+  "description": "Managed NFS for Linux shared by 1000s of instances across AZs; pay per use; Standard / IA / Archive tiers.",
+  "icon": {
+    "file": "efs.svg",
+    "kind": "service",
+    "color": "#7AA116"
+  },
+  "links": [
+    {
+      "to": "ec2",
+      "label": "is mounted (NFS) by many"
+    },
+    {
+      "to": "subnet",
+      "label": "has mount target in each AZ"
+    }
+  ]
+}

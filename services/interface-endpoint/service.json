@@ -1,0 +1,39 @@
+{
+  "name": "Interface Endpoint",
+  "category": "net",
+  "exams": [
+    "soa-c03"
+  ],
+  "description": "PrivateLink ENI with private IP for most AWS services. Costs per hour + GB.",
+  "icon": {
+    "file": "interface-endpoint.svg",
+    "kind": "service",
+    "color": "#8C4FFF"
+  },
+  "links": [
+    {
+      "to": "subnet",
+      "label": "places ENI in"
+    },
+    {
+      "to": "systems-manager",
+      "label": "lets private EC2 reach (ssm, ssmmessages, ec2messages)"
+    },
+    {
+      "to": "cloudwatch-logs",
+      "label": "lets private resources reach"
+    },
+    {
+      "to": "secrets-manager",
+      "label": "lets private resources reach"
+    },
+    {
+      "to": "kms",
+      "label": "lets private resources reach"
+    },
+    {
+      "to": "s3",
+      "label": "gives private access (ENIs + SGs, $0.01/h per AZ, DNS hostnames + DNS Support on; from on-prem via VPN/DX) to"
+    }
+  ]
+}

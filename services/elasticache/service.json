@@ -1,0 +1,27 @@
+{
+  "name": "ElastiCache",
+  "category": "db",
+  "exams": [
+    "soa-c03"
+  ],
+  "description": "Managed in-memory Redis (replication, Multi-AZ, persistence) or Memcached (sharding, no HA). Needs app code changes.",
+  "icon": {
+    "file": "elasticache.svg",
+    "kind": "service",
+    "color": "#C925D1"
+  },
+  "links": [
+    {
+      "to": "rds",
+      "label": "caches query results in front of"
+    },
+    {
+      "to": "dynamodb",
+      "label": "caches in front of"
+    },
+    {
+      "to": "cloudwatch-metrics",
+      "label": "sends Evictions, CPUUtilization, SwapUsage, ReplicationLag to"
+    }
+  ]
+}

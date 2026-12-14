@@ -1,0 +1,31 @@
+{
+  "name": "API Gateway",
+  "category": "net",
+  "exams": [
+    "soa-c03"
+  ],
+  "description": "Managed API front door: edge-optimized, regional or private endpoints.",
+  "icon": {
+    "file": "api-gateway.svg",
+    "kind": "service",
+    "color": "#8C4FFF"
+  },
+  "links": [
+    {
+      "to": "cloudfront",
+      "label": "edge-optimized endpoints are served through the edge locations of"
+    },
+    {
+      "to": "lambda",
+      "label": "invokes (typical serverless backend)"
+    },
+    {
+      "to": "interface-endpoint",
+      "label": "private APIs are reachable only through"
+    },
+    {
+      "to": "cloudwatch-logs",
+      "label": "sends access / execution logs to"
+    }
+  ]
+}

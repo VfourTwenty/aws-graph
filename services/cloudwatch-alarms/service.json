@@ -1,0 +1,43 @@
+{
+  "name": "CloudWatch Alarms",
+  "category": "mgmt",
+  "exams": [
+    "soa-c03"
+  ],
+  "description": "OK / ALARM / INSUFFICIENT_DATA on a metric, metric filter or anomaly band; composite alarms; act on EC2, ASG, SNS.",
+  "icon": {
+    "file": "cloudwatch-alarms.svg",
+    "kind": "resource",
+    "color": "#E7157B"
+  },
+  "links": [
+    {
+      "to": "sns",
+      "label": "notifies via"
+    },
+    {
+      "to": "auto-scaling",
+      "label": "triggers scaling policy of"
+    },
+    {
+      "to": "ec2",
+      "label": "can stop / terminate / reboot / recover"
+    },
+    {
+      "to": "systems-manager",
+      "label": "can create OpsItem / run Automation in"
+    },
+    {
+      "to": "kms",
+      "label": "alert when a key pending deletion is used (CloudTrail → metric filter)"
+    },
+    {
+      "to": "sns",
+      "label": "billing alarm (EstimatedCharges metric, us-east-1 only) notifies via"
+    },
+    {
+      "to": "lambda",
+      "label": "can invoke (e.g. canary alarm → Lambda fails over a Route 53 record)"
+    }
+  ]
+}

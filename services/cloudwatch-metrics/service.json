@@ -1,0 +1,23 @@
+{
+  "name": "CloudWatch Metrics",
+  "category": "mgmt",
+  "exams": [
+    "soa-c03"
+  ],
+  "description": "Metrics in namespaces with dimensions; EC2 5-min (detailed 1-min); custom via PutMetricData (high-res down to 1 s); anomaly detection.",
+  "icon": {
+    "file": "cloudwatch-metrics.svg",
+    "kind": "service",
+    "color": "#E7157B"
+  },
+  "links": [
+    {
+      "to": "cloudwatch-alarms",
+      "label": "is evaluated by"
+    },
+    {
+      "to": "cloudwatch-dashboards",
+      "label": "is visualized in"
+    }
+  ]
+}

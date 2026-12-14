@@ -1,0 +1,35 @@
+{
+  "name": "Firewall Manager",
+  "category": "sec",
+  "exams": [
+    "soa-c03"
+  ],
+  "description": "Central security policies across all accounts of an Organization.",
+  "icon": {
+    "file": "firewall-manager.svg",
+    "kind": "service",
+    "color": "#DD344C"
+  },
+  "links": [
+    {
+      "to": "waf",
+      "label": "applies WAF rules org-wide via"
+    },
+    {
+      "to": "shield",
+      "label": "applies Shield Advanced protections org-wide via"
+    },
+    {
+      "to": "security-group",
+      "label": "applies security group policies to"
+    },
+    {
+      "to": "organizations",
+      "label": "manages policies across all accounts of"
+    },
+    {
+      "to": "security-hub",
+      "label": "sends findings to"
+    }
+  ]
+}

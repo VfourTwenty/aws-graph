@@ -1,0 +1,55 @@
+{
+  "name": "AWS Backup",
+  "category": "storage",
+  "exams": [
+    "soa-c03"
+  ],
+  "description": "Central, tag-based Backup Plans across EC2, EBS, S3, RDS, Aurora, DynamoDB, EFS, FSx…; PITR, cross-Region / cross-account; Vault Lock (WORM).",
+  "icon": {
+    "file": "aws-backup.svg",
+    "kind": "service",
+    "color": "#7AA116"
+  },
+  "links": [
+    {
+      "to": "ebs",
+      "label": "backs up"
+    },
+    {
+      "to": "rds",
+      "label": "backs up"
+    },
+    {
+      "to": "efs",
+      "label": "backs up"
+    },
+    {
+      "to": "dynamodb",
+      "label": "backs up"
+    },
+    {
+      "to": "ec2",
+      "label": "backs up as an AMI (no reboot, so no file-system-integrity guarantee)"
+    },
+    {
+      "to": "fsx",
+      "label": "backs up"
+    },
+    {
+      "to": "s3",
+      "label": "backs up buckets of"
+    },
+    {
+      "to": "aurora",
+      "label": "backs up"
+    },
+    {
+      "to": "storage-gateway",
+      "label": "backs up Volume Gateway volumes of"
+    },
+    {
+      "to": "aws-backup",
+      "label": "copies backups cross-Region / cross-account to the vaults of"
+    }
+  ]
+}

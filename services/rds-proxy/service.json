@@ -1,0 +1,31 @@
+{
+  "name": "RDS Proxy",
+  "category": "db",
+  "exams": [
+    "soa-c03"
+  ],
+  "description": "Serverless connection pooling for RDS / Aurora: up to 66% faster failover, IAM auth, never public (VPC only).",
+  "icon": {
+    "file": "rds-proxy.svg",
+    "kind": "resource",
+    "color": "#C925D1"
+  },
+  "links": [
+    {
+      "to": "rds",
+      "label": "pools connections to"
+    },
+    {
+      "to": "aurora",
+      "label": "pools connections to"
+    },
+    {
+      "to": "secrets-manager",
+      "label": "reads DB credentials from"
+    },
+    {
+      "to": "subnet",
+      "label": "runs only inside the VPC (never publicly accessible) in"
+    }
+  ]
+}

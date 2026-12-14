@@ -1,0 +1,27 @@
+{
+  "name": "SNS",
+  "category": "appint",
+  "exams": [
+    "soa-c03"
+  ],
+  "description": "Pub/sub messaging: one topic, many subscribers.",
+  "icon": {
+    "file": "sns.svg",
+    "kind": "service",
+    "color": "#E7157B"
+  },
+  "links": [
+    {
+      "to": "sqs",
+      "label": "fans out to (cross-Region OK; the queue needs an access policy)"
+    },
+    {
+      "to": "lambda",
+      "label": "invokes"
+    },
+    {
+      "to": "kinesis-data-firehose",
+      "label": "delivers to"
+    }
+  ]
+}

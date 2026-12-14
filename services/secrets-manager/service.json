@@ -1,0 +1,27 @@
+{
+  "name": "Secrets Manager",
+  "category": "sec",
+  "exams": [
+    "soa-c03"
+  ],
+  "description": "Stores secrets with built-in rotation.",
+  "icon": {
+    "file": "secrets-manager.svg",
+    "kind": "service",
+    "color": "#DD344C"
+  },
+  "links": [
+    {
+      "to": "rds",
+      "label": "auto-rotates password of"
+    },
+    {
+      "to": "lambda",
+      "label": "rotation is performed by"
+    },
+    {
+      "to": "cloudtrail",
+      "label": "logs rotation events (RotationFailed, RotationAbandoned…) to"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "VPC",
+  "category": "net",
+  "exams": [
+    "soa-c03"
+  ],
+  "description": "Your isolated private network in a Region.",
+  "icon": {
+    "file": "vpc.svg",
+    "kind": "service",
+    "color": "#8C4FFF"
+  },
+  "links": []
+}

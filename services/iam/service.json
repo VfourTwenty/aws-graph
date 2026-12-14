@@ -1,0 +1,47 @@
+{
+  "name": "IAM",
+  "category": "sec",
+  "exams": [
+    "soa-c03"
+  ],
+  "description": "Users, groups, roles, policies; permission boundaries; Credentials Report, Access Advisor, Policy Simulator.",
+  "icon": {
+    "file": "iam.svg",
+    "kind": "service",
+    "color": "#DD344C"
+  },
+  "links": [
+    {
+      "to": "ec2",
+      "label": "instance profile (role) gives credentials to"
+    },
+    {
+      "to": "lambda",
+      "label": "execution role gives permissions to"
+    },
+    {
+      "to": "s3",
+      "label": "IAM policies & instance roles grant access to"
+    },
+    {
+      "to": "cloudtrail",
+      "label": "all API calls by principals logged in"
+    },
+    {
+      "to": "ecs",
+      "label": "instance profile (EC2 launch type) + a task role per task give permissions to"
+    },
+    {
+      "to": "ami",
+      "label": "policy condition ec2:ResourceTag restricts launches to approved"
+    },
+    {
+      "to": "systems-manager",
+      "label": "AmazonSSMManagedInstanceCore role lets instances register with"
+    },
+    {
+      "to": "rds-proxy",
+      "label": "enforces IAM authentication to the DB through"
+    }
+  ]
+}

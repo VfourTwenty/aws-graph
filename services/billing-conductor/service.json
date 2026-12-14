@@ -1,0 +1,19 @@
+{
+  "name": "Billing Conductor",
+  "category": "finops",
+  "exams": [
+    "soa-c03"
+  ],
+  "description": "Custom pro forma billing: group accounts, apply markups/discounts, chargeback/showback. Doesn't change the real AWS bill.",
+  "icon": {
+    "file": "billing-conductor.svg",
+    "kind": "service",
+    "color": "#7AA116"
+  },
+  "links": [
+    {
+      "to": "organizations",
+      "label": "groups accounts and builds pro forma bills for"
+    }
+  ]
+}

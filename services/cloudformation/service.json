@@ -1,0 +1,67 @@
+{
+  "name": "CloudFormation",
+  "category": "mgmt",
+  "exams": [
+    "soa-c03"
+  ],
+  "description": "Infrastructure as code (YAML / JSON): stacks, rollbacks, DeletionPolicy, stack policies, cfn-init, nested / cross stacks, StackSets, drift.",
+  "icon": {
+    "file": "cloudformation.svg",
+    "kind": "service",
+    "color": "#E7157B"
+  },
+  "links": [
+    {
+      "to": "ec2",
+      "label": "provisions and bootstraps (UserData via Fn::Base64, cfn-init / cfn-signal)"
+    },
+    {
+      "to": "vpc",
+      "label": "provisions resources like"
+    },
+    {
+      "to": "s3",
+      "label": "reads templates from"
+    },
+    {
+      "to": "parameter-store",
+      "label": "resolves dynamic references from"
+    },
+    {
+      "to": "secrets-manager",
+      "label": "resolves dynamic references from"
+    },
+    {
+      "to": "organizations",
+      "label": "StackSets deploy across accounts in"
+    },
+    {
+      "to": "sns",
+      "label": "sends stack events to"
+    },
+    {
+      "to": "aws-config",
+      "label": "StackSets deploy rules to many accounts for"
+    },
+    {
+      "to": "lambda",
+      "label": "custom resources run (e.g. empty an S3 bucket before deletion) on"
+    },
+    {
+      "to": "iam",
+      "label": "assumes a service role (user needs iam:PassRole) from; CAPABILITY_IAM to create IAM resources in"
+    },
+    {
+      "to": "auto-scaling",
+      "label": "UpdatePolicy rolls (AutoScalingRollingUpdate) or replaces (AutoScalingReplacingUpdate) instances of"
+    },
+    {
+      "to": "rds",
+      "label": "DeletionPolicy / UpdateReplacePolicy Snapshot protects; sets master password via Secrets Manager for"
+    },
+    {
+      "to": "cloudformation",
+      "label": "nested stacks and exported outputs (Fn::ImportValue) link to other stacks of"
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+name: New service
+description: Add an AWS service to the graph
+title: "Add <Service>"
+labels: ["new service"]
+body:
+  - type: markdown
+    attributes:
+      value: One issue per service. The format is in [docs/data-format.md](https://github.com/VfourTwenty/aws-graph/blob/main/docs/data-format.md).
+  - type: input
+    id: name
+    attributes:
+      label: Service name
+      placeholder: e.g. Step Functions
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options:
+        - Analytics
+        - Application Integration
+        - Cloud Financial Management
+        - Compute
+        - Containers
+        - Database
+        - Developer Tools
+        - Management & Governance
+        - Migration & Modernization
+        - Networking & Content Delivery
+        - Security, Identity & Compliance
+        - Storage
+        - Other / not sure
+    validations:
+      required: true
+  - type: input
+    id: tags
+    attributes:
+      label: Exam tags
+      description: Exam codes it is in scope for, or "none"
+      placeholder: e.g. SOA-C03
+  - type: textarea
+    id: links
+    attributes:
+      label: Main connections
+      description: Which services it works with, and how, written as "this service → does what to → target"
+      placeholder: |
+        - Step Functions invokes Lambda
+        - EventBridge starts Step Functions
+  - type: input
+    id: source
+    attributes:
+      label: AWS docs link
+      placeholder: https://docs.aws.amazon.com/...
+    validations:
+      required: true
+  - type: dropdown
+    id: who
+    attributes:
+      label: Who adds it?
+      options:
+        - I'll open the PR
+        - Just a request, anyone can pick it up
+    validations:
+      required: true

@@ -1,0 +1,35 @@
+{
+  "name": "Storage Gateway",
+  "category": "storage",
+  "exams": [
+    "soa-c03"
+  ],
+  "description": "Bridge from on-premises storage to AWS.",
+  "icon": {
+    "file": "storage-gateway.svg",
+    "kind": "service",
+    "color": "#7AA116"
+  },
+  "links": [
+    {
+      "to": "s3",
+      "label": "stores on-prem data in"
+    },
+    {
+      "to": "s3-glacier",
+      "label": "Tape Gateway archives tapes to (File GW via lifecycle)"
+    },
+    {
+      "to": "ebs",
+      "label": "Volume Gateway keeps volume backups as snapshots of"
+    },
+    {
+      "to": "cloudwatch-metrics",
+      "label": "reports CacheHitPercent / CachePercentUsed to"
+    },
+    {
+      "to": "iam",
+      "label": "File Gateway reaches buckets with a role from"
+    }
+  ]
+}

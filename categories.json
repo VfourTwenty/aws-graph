@@ -1,0 +1,62 @@
+{
+  "analytics": {
+    "name": "Analytics",
+    "short": "Analytics",
+    "color": "#8C4FFF"
+  },
+  "appint": {
+    "name": "Application Integration",
+    "short": "Integration",
+    "color": "#E7157B"
+  },
+  "finops": {
+    "name": "Cloud Financial Management",
+    "short": "Cost",
+    "color": "#7AA116"
+  },
+  "compute": {
+    "name": "Compute",
+    "short": "Compute",
+    "color": "#ED7100"
+  },
+  "containers": {
+    "name": "Containers",
+    "short": "Containers",
+    "color": "#ED7100"
+  },
+  "db": {
+    "name": "Database",
+    "short": "Database",
+    "color": "#C925D1"
+  },
+  "devtools": {
+    "name": "Developer Tools",
+    "short": "DevTools",
+    "color": "#C925D1"
+  },
+  "mgmt": {
+    "name": "Management & Governance",
+    "short": "Management",
+    "color": "#E7157B"
+  },
+  "migration": {
+    "name": "Migration & Modernization",
+    "short": "Migration",
+    "color": "#01A88D"
+  },
+  "net": {
+    "name": "Networking & Content Delivery",
+    "short": "Networking",
+    "color": "#8C4FFF"
+  },
+  "sec": {
+    "name": "Security, Identity & Compliance",
+    "short": "Security",
+    "color": "#DD344C"
+  },
+  "storage": {
+    "name": "Storage",
+    "short": "Storage",
+    "color": "#7AA116"
+  }
+}

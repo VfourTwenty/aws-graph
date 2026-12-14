@@ -1,0 +1,31 @@
+{
+  "name": "VPC Flow Logs",
+  "category": "net",
+  "exams": [
+    "soa-c03"
+  ],
+  "description": "Captures IP traffic metadata (ACCEPT/REJECT) for VPC, subnet or ENI.",
+  "icon": {
+    "file": "vpc-flow-logs.svg",
+    "kind": "resource",
+    "color": "#8C4FFF"
+  },
+  "links": [
+    {
+      "to": "vpc",
+      "label": "captures IP traffic of (VPC / subnet / ENI)"
+    },
+    {
+      "to": "cloudwatch-logs",
+      "label": "publishes to"
+    },
+    {
+      "to": "s3",
+      "label": "publishes to"
+    },
+    {
+      "to": "kinesis-data-firehose",
+      "label": "publishes to"
+    }
+  ]
+}

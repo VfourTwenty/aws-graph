@@ -1,0 +1,39 @@
+{
+  "name": "CloudWatch Logs",
+  "category": "mgmt",
+  "exams": [
+    "soa-c03"
+  ],
+  "description": "Log groups / streams with retention; Logs Insights queries; metric + subscription filters (real-time); S3 export (≤ 12 h); data protection masking.",
+  "icon": {
+    "file": "cloudwatch-logs.svg",
+    "kind": "resource",
+    "color": "#E7157B"
+  },
+  "links": [
+    {
+      "to": "cloudwatch-metrics",
+      "label": "metric filter turns log patterns into"
+    },
+    {
+      "to": "lambda",
+      "label": "subscription filter streams to"
+    },
+    {
+      "to": "kinesis-data-firehose",
+      "label": "subscription filter streams to"
+    },
+    {
+      "to": "opensearch",
+      "label": "subscription filter streams to"
+    },
+    {
+      "to": "s3",
+      "label": "exports (batch, up to 12h delay) to"
+    },
+    {
+      "to": "kinesis-data-streams",
+      "label": "subscription filter streams in real time (also cross-account destinations) to"
+    }
+  ]
+}

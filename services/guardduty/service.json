@@ -1,0 +1,39 @@
+{
+  "name": "GuardDuty",
+  "category": "sec",
+  "exams": [
+    "soa-c03"
+  ],
+  "description": "ML-based threat detection across your account.",
+  "icon": {
+    "file": "guardduty.svg",
+    "kind": "service",
+    "color": "#DD344C"
+  },
+  "links": [
+    {
+      "to": "eventbridge",
+      "label": "emits findings to"
+    },
+    {
+      "to": "vpc-flow-logs",
+      "label": "analyzes"
+    },
+    {
+      "to": "cloudtrail",
+      "label": "analyzes"
+    },
+    {
+      "to": "security-hub",
+      "label": "sends findings to"
+    },
+    {
+      "to": "lambda",
+      "label": "findings trigger (via EventBridge)"
+    },
+    {
+      "to": "detective",
+      "label": "findings are investigated (root cause) in"
+    }
+  ]
+}

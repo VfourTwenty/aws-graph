@@ -1,0 +1,25 @@
+name: Fix or improve
+description: Wrong or outdated fact, missing link, note improvement, bug in the page
+title: "Fix: "
+labels: ["fix"]
+body:
+  - type: input
+    id: where
+    attributes:
+      label: Where
+      description: Service (or part of the page)
+      placeholder: e.g. S3 notes, or the search box
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What's wrong and what it should be
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Source
+      description: AWS docs link for fact changes
+      placeholder: https://docs.aws.amazon.com/...

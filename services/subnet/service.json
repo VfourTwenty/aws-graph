@@ -1,0 +1,19 @@
+{
+  "name": "Subnet",
+  "category": "net",
+  "exams": [
+    "soa-c03"
+  ],
+  "description": "AZ-scoped slice of a VPC CIDR. Public = route to IGW; private = no IGW route.",
+  "icon": {
+    "file": "subnet.svg",
+    "kind": "resource",
+    "color": "#00A4A6"
+  },
+  "links": [
+    {
+      "to": "vpc",
+      "label": "is part of"
+    }
+  ]
+}

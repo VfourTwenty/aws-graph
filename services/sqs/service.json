@@ -1,0 +1,27 @@
+{
+  "name": "SQS",
+  "category": "appint",
+  "exams": [
+    "soa-c03"
+  ],
+  "description": "Fully managed message queue to decouple app tiers.",
+  "icon": {
+    "file": "sqs.svg",
+    "kind": "service",
+    "color": "#E7157B"
+  },
+  "links": [
+    {
+      "to": "lambda",
+      "label": "triggers (event source mapping)"
+    },
+    {
+      "to": "auto-scaling",
+      "label": "queue depth drives scaling of (worker tier)"
+    },
+    {
+      "to": "cloudwatch-metrics",
+      "label": "publishes ApproximateNumberOfMessages (scale workers on it) to"
+    }
+  ]
+}

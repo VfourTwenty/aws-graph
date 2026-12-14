@@ -1,0 +1,27 @@
+{
+  "name": "Control Tower",
+  "category": "mgmt",
+  "exams": [
+    "soa-c03"
+  ],
+  "description": "Set up and govern a secure multi-account environment.",
+  "icon": {
+    "file": "control-tower.svg",
+    "kind": "service",
+    "color": "#E7157B"
+  },
+  "links": [
+    {
+      "to": "organizations",
+      "label": "builds landing zone on"
+    },
+    {
+      "to": "aws-config",
+      "label": "implements detective guardrails with"
+    },
+    {
+      "to": "cloudtrail",
+      "label": "enables org trail via"
+    }
+  ]
+}

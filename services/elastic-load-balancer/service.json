@@ -1,0 +1,43 @@
+{
+  "name": "Elastic Load Balancer",
+  "category": "net",
+  "exams": [
+    "soa-c03"
+  ],
+  "description": "Managed multi-AZ load balancers: ALB (L7 HTTP), NLB (L4 TCP/UDP, static IP), GWLB (L3 appliances), CLB (legacy).",
+  "icon": {
+    "file": "elastic-load-balancer.svg",
+    "kind": "service",
+    "color": "#8C4FFF"
+  },
+  "links": [
+    {
+      "to": "cloudwatch-metrics",
+      "label": "sends request count, latency, 5xx, healthy hosts to"
+    },
+    {
+      "to": "s3",
+      "label": "writes access logs to"
+    },
+    {
+      "to": "ec2",
+      "label": "distributes traffic to (target group)"
+    },
+    {
+      "to": "lambda",
+      "label": "can target"
+    },
+    {
+      "to": "ecs",
+      "label": "distributes traffic to (ALB for most, NLB for high performance / PrivateLink)"
+    },
+    {
+      "to": "subnet",
+      "label": "deploys nodes into (≥2 AZs)"
+    },
+    {
+      "to": "elastic-load-balancer",
+      "label": "NLB can forward to an ALB target group of"
+    }
+  ]
+}

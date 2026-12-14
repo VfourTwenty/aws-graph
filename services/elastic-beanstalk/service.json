@@ -1,0 +1,35 @@
+{
+  "name": "Elastic Beanstalk",
+  "category": "compute",
+  "exams": [
+    "soa-c03"
+  ],
+  "description": "PaaS: deploys app + EC2, ASG, ELB for you. Deployment policies (rolling, immutable, blue/green).",
+  "icon": {
+    "file": "elastic-beanstalk.svg",
+    "kind": "service",
+    "color": "#ED7100"
+  },
+  "links": [
+    {
+      "to": "ec2",
+      "label": "provisions"
+    },
+    {
+      "to": "auto-scaling",
+      "label": "provisions"
+    },
+    {
+      "to": "elastic-load-balancer",
+      "label": "provisions"
+    },
+    {
+      "to": "cloudformation",
+      "label": "is built on (stacks under the hood)"
+    },
+    {
+      "to": "cloudwatch-logs",
+      "label": "sends application logs to"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "IAM Identity Center",
+  "category": "sec",
+  "exams": [
+    "soa-c03"
+  ],
+  "description": "SSO across accounts in an Organization with permission sets.",
+  "icon": {
+    "file": "iam-identity-center.svg",
+    "kind": "service",
+    "color": "#DD344C"
+  },
+  "links": [
+    {
+      "to": "organizations",
+      "label": "provides SSO for accounts in"
+    }
+  ]
+}

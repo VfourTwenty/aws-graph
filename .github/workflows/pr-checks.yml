@@ -1,0 +1,31 @@
+name: PR checks
+
+on:
+  pull_request:
+    types: [opened, edited, synchronize, reopened]
+
+permissions:
+  contents: read
+
+jobs:
+  art-mask-checkbox:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Art PRs must say whether they come with a mask
+        env:
+          BASE: ${{ github.event.pull_request.base.sha }}
+          BODY: ${{ github.event.pull_request.body }}
+        run: |
+          changed=$(git diff --name-only "$BASE"...HEAD -- 'services/*/character/*')
+          if [ -z "$changed" ]; then echo "No character files changed."; exit 0; fi
+          echo "Character files changed:"; echo "$changed"
+          with=$(printf '%s' "$BODY" | grep -ciE '^\s*-\s*\[[xX]\]\s*\**with mask' || true)
+          without=$(printf '%s' "$BODY" | grep -ciE '^\s*-\s*\[[xX]\]\s*\**without mask' || true)
+          if [ "$((with + without))" -ne 1 ]; then
+            echo "::error::This PR changes character art. In the PR description tick exactly one: 'With mask' or 'Without mask'."
+            exit 1
+          fi
+          echo "Mask checkbox: $([ "$with" -eq 1 ] && echo with || echo without) mask"

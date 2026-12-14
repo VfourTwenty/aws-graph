@@ -1,0 +1,55 @@
+{
+  "name": "ECS",
+  "category": "containers",
+  "exams": [
+    "soa-c03"
+  ],
+  "description": "Elastic Container Service: AWS-native container orchestration.",
+  "icon": {
+    "file": "ecs-fargate.svg",
+    "kind": "service",
+    "color": "#ED7100"
+  },
+  "links": [
+    {
+      "to": "cloudwatch-logs",
+      "label": "sends task logs (awslogs driver or FireLens sidecar) to"
+    },
+    {
+      "to": "subnet",
+      "label": "runs tasks in"
+    },
+    {
+      "to": "ec2",
+      "label": "EC2 launch type runs tasks on instances (ECS Agent) of"
+    },
+    {
+      "to": "ecr",
+      "label": "pulls container images from"
+    },
+    {
+      "to": "efs",
+      "label": "mounts shared volumes (EC2 + Fargate) from"
+    },
+    {
+      "to": "s3",
+      "label": "mounts S3 Files (Fargate / Managed Instances) from"
+    },
+    {
+      "to": "auto-scaling",
+      "label": "capacity provider adds instances through (Service Auto Scaling scales tasks)"
+    },
+    {
+      "to": "cloudwatch-metrics",
+      "label": "service CPU / RAM metrics drive task scaling via"
+    },
+    {
+      "to": "secrets-manager",
+      "label": "references sensitive data from"
+    },
+    {
+      "to": "parameter-store",
+      "label": "references sensitive data from"
+    }
+  ]
+}

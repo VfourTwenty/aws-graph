@@ -1,0 +1,39 @@
+{
+  "name": "AWS Budgets",
+  "category": "finops",
+  "exams": [
+    "soa-c03"
+  ],
+  "description": "Alerts when cost or usage exceeds a budget.",
+  "icon": {
+    "file": "aws-budgets.svg",
+    "kind": "service",
+    "color": "#7AA116"
+  },
+  "links": [
+    {
+      "to": "sns",
+      "label": "sends budget alerts (up to 5 per budget) via"
+    },
+    {
+      "to": "organizations",
+      "label": "can filter by linked account in"
+    },
+    {
+      "to": "cost-explorer",
+      "label": "uses the same cost data and filters as"
+    },
+    {
+      "to": "ec2",
+      "label": "Reservation budget tracks RI utilization of"
+    },
+    {
+      "to": "rds",
+      "label": "Reservation budget tracks RI utilization of"
+    },
+    {
+      "to": "elasticache",
+      "label": "Reservation budget tracks RI utilization of"
+    }
+  ]
+}

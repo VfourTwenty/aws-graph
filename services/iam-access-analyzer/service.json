@@ -1,0 +1,43 @@
+{
+  "name": "IAM Access Analyzer",
+  "category": "sec",
+  "exams": [
+    "soa-c03"
+  ],
+  "description": "Flags resources shared outside a zone of trust (account or Organization): S3, roles, KMS, Lambda, SQS, Secrets Manager.",
+  "icon": {
+    "file": "iam-access-analyzer.svg",
+    "kind": "resource",
+    "color": "#DD344C"
+  },
+  "links": [
+    {
+      "to": "s3",
+      "label": "flags public / cross-account access to (bucket policies, ACLs, Access Points)"
+    },
+    {
+      "to": "security-hub",
+      "label": "sends findings to"
+    },
+    {
+      "to": "iam",
+      "label": "is a feature of"
+    },
+    {
+      "to": "kms",
+      "label": "flags keys shared outside the zone of trust in"
+    },
+    {
+      "to": "lambda",
+      "label": "flags functions / layers shared outside the zone of trust in"
+    },
+    {
+      "to": "sqs",
+      "label": "flags queues shared outside the zone of trust in"
+    },
+    {
+      "to": "secrets-manager",
+      "label": "flags secrets shared outside the zone of trust in"
+    }
+  ]
+}

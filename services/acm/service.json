@@ -1,0 +1,31 @@
+{
+  "name": "ACM",
+  "category": "sec",
+  "exams": [
+    "soa-c03"
+  ],
+  "description": "Free public TLS certificates with auto-renewal.",
+  "icon": {
+    "file": "acm.svg",
+    "kind": "service",
+    "color": "#DD344C"
+  },
+  "links": [
+    {
+      "to": "elastic-load-balancer",
+      "label": "provides TLS certificates to (several per ALB / NLB listener via SNI)"
+    },
+    {
+      "to": "cloudfront",
+      "label": "provides TLS certificate to (must be us-east-1)"
+    },
+    {
+      "to": "eventbridge",
+      "label": "sends daily expiry events (imported certs, from 45 days) to"
+    },
+    {
+      "to": "api-gateway",
+      "label": "provides custom-domain certificates (edge-optimized → us-east-1, regional → same Region) for"
+    }
+  ]
+}

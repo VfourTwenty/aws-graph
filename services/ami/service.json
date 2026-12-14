@@ -1,0 +1,19 @@
+{
+  "name": "AMI",
+  "category": "compute",
+  "exams": [
+    "soa-c03"
+  ],
+  "description": "Machine image for launching EC2. Region-scoped (copy across Regions); share or copy across accounts.",
+  "icon": {
+    "file": "ami.svg",
+    "kind": "resource",
+    "color": "#ED7100"
+  },
+  "links": [
+    {
+      "to": "ec2",
+      "label": "launches"
+    }
+  ]
+}

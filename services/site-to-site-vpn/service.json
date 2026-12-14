@@ -1,0 +1,23 @@
+{
+  "name": "Site-to-Site VPN",
+  "category": "net",
+  "exams": [
+    "soa-c03"
+  ],
+  "description": "IPsec tunnels over internet from on-prem to VGW or TGW.",
+  "icon": {
+    "file": "site-to-site-vpn.svg",
+    "kind": "service",
+    "color": "#8C4FFF"
+  },
+  "links": [
+    {
+      "to": "transit-gateway",
+      "label": "terminates on (or on a VGW)"
+    },
+    {
+      "to": "direct-connect",
+      "label": "is a backup / encrypts over"
+    }
+  ]
+}

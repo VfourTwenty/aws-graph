@@ -1,0 +1,31 @@
+{
+  "name": "RAM",
+  "category": "sec",
+  "exams": [
+    "soa-c03"
+  ],
+  "description": "Resource Access Manager: share resources across accounts.",
+  "icon": {
+    "file": "ram.svg",
+    "kind": "service",
+    "color": "#DD344C"
+  },
+  "links": [
+    {
+      "to": "subnet",
+      "label": "shares VPC subnets (same Organization; not SGs, not the default VPC) of"
+    },
+    {
+      "to": "transit-gateway",
+      "label": "shares across accounts"
+    },
+    {
+      "to": "route-53",
+      "label": "shares Resolver rules of"
+    },
+    {
+      "to": "organizations",
+      "label": "shares resources within"
+    }
+  ]
+}

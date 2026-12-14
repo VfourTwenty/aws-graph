@@ -1,0 +1,47 @@
+{
+  "name": "Compute Optimizer",
+  "category": "mgmt",
+  "exams": [
+    "soa-c03"
+  ],
+  "description": "ML right-sizing recommendations from CloudWatch metrics.",
+  "icon": {
+    "file": "compute-optimizer.svg",
+    "kind": "service",
+    "color": "#E7157B"
+  },
+  "links": [
+    {
+      "to": "ec2",
+      "label": "right-sizes"
+    },
+    {
+      "to": "auto-scaling",
+      "label": "right-sizes"
+    },
+    {
+      "to": "ebs",
+      "label": "right-sizes"
+    },
+    {
+      "to": "lambda",
+      "label": "right-sizes memory of"
+    },
+    {
+      "to": "cloudwatch-metrics",
+      "label": "analyzes utilization from"
+    },
+    {
+      "to": "rds",
+      "label": "right-sizes Aurora/RDS"
+    },
+    {
+      "to": "ecs",
+      "label": "right-sizes"
+    },
+    {
+      "to": "s3",
+      "label": "exports recommendations to"
+    }
+  ]
+}

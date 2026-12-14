@@ -1,0 +1,47 @@
+{
+  "name": "Systems Manager",
+  "category": "mgmt",
+  "exams": [
+    "soa-c03"
+  ],
+  "description": "Free fleet management for EC2 + on-prem: Run Command, Automation, Patch Manager, State Manager, Inventory, OpsCenter. Needs SSM Agent + IAM role.",
+  "icon": {
+    "file": "systems-manager.svg",
+    "kind": "service",
+    "color": "#E7157B"
+  },
+  "links": [
+    {
+      "to": "ec2",
+      "label": "manages (needs SSM Agent + instance role)"
+    },
+    {
+      "to": "ami",
+      "label": "Automation builds / patches golden"
+    },
+    {
+      "to": "s3",
+      "label": "stores Run Command output, patch compliance and Inventory data in"
+    },
+    {
+      "to": "auto-scaling",
+      "label": "Automation patches the AMI, updates the launch template and starts an instance refresh on"
+    },
+    {
+      "to": "cloudwatch-logs",
+      "label": "sends Run Command output to"
+    },
+    {
+      "to": "sns",
+      "label": "sends Run Command status / OpsCenter notifications to"
+    },
+    {
+      "to": "ebs",
+      "label": "Automation snapshots (AWS-CreateSnapshot) orphaned volumes of"
+    },
+    {
+      "to": "cloudwatch-agent",
+      "label": "State Manager association installs and configures"
+    }
+  ]
+}

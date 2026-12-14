@@ -1,0 +1,71 @@
+{
+  "name": "KMS",
+  "category": "sec",
+  "exams": [
+    "soa-c03"
+  ],
+  "description": "Managed encryption keys, integrated with IAM and CloudTrail.",
+  "icon": {
+    "file": "kms.svg",
+    "kind": "service",
+    "color": "#DD344C"
+  },
+  "links": [
+    {
+      "to": "cloudwatch-logs",
+      "label": "encrypts log groups of"
+    },
+    {
+      "to": "cloudtrail",
+      "label": "encrypts trail files (SSE-KMS) for"
+    },
+    {
+      "to": "ebs",
+      "label": "encrypts volumes & snapshots of"
+    },
+    {
+      "to": "s3",
+      "label": "encrypts objects (SSE-KMS) in"
+    },
+    {
+      "to": "efs",
+      "label": "encrypts at rest"
+    },
+    {
+      "to": "rds",
+      "label": "encrypts at rest (enable at creation); share the customer managed key to share an encrypted snapshot"
+    },
+    {
+      "to": "secrets-manager",
+      "label": "encrypts secrets of"
+    },
+    {
+      "to": "parameter-store",
+      "label": "encrypts SecureString values of"
+    },
+    {
+      "to": "dynamodb",
+      "label": "encrypts tables (multi-Region keys for Global Tables)"
+    },
+    {
+      "to": "aurora",
+      "label": "encrypts (multi-Region keys for Global Aurora)"
+    },
+    {
+      "to": "cloudtrail",
+      "label": "logs every key use in"
+    },
+    {
+      "to": "sqs",
+      "label": "encrypts messages at rest in"
+    },
+    {
+      "to": "sns",
+      "label": "encrypts messages at rest in"
+    },
+    {
+      "to": "ami",
+      "label": "customer managed key must be shared to share or copy an encrypted"
+    }
+  ]
+}

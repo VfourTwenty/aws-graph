@@ -1,0 +1,23 @@
+{
+  "name": "X-Ray",
+  "category": "devtools",
+  "exams": [
+    "soa-c03"
+  ],
+  "description": "Distributed tracing with a visual service map of your app.",
+  "icon": {
+    "file": "x-ray.svg",
+    "kind": "service",
+    "color": "#C925D1"
+  },
+  "links": [
+    {
+      "to": "lambda",
+      "label": "traces requests through"
+    },
+    {
+      "to": "ecs",
+      "label": "traces requests through (daemon per EC2 instance or sidecar; Fargate = sidecar only)"
+    }
+  ]
+}

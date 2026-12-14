@@ -1,0 +1,19 @@
+{
+  "name": "NACL",
+  "category": "net",
+  "exams": [
+    "soa-c03"
+  ],
+  "description": "Stateless, subnet-level firewall. Allow + deny, numbered rules, need ephemeral ports.",
+  "icon": {
+    "file": "nacl.svg",
+    "kind": "resource",
+    "color": "#8C4FFF"
+  },
+  "links": [
+    {
+      "to": "subnet",
+      "label": "filters traffic (stateless) for"
+    }
+  ]
+}

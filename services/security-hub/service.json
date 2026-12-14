@@ -1,0 +1,35 @@
+{
+  "name": "Security Hub",
+  "category": "sec",
+  "exams": [
+    "soa-c03"
+  ],
+  "description": "Central security dashboard and findings across accounts.",
+  "icon": {
+    "file": "security-hub.svg",
+    "kind": "service",
+    "color": "#DD344C"
+  },
+  "links": [
+    {
+      "to": "eventbridge",
+      "label": "emits findings to"
+    },
+    {
+      "to": "aws-config",
+      "label": "requires (must be enabled first)"
+    },
+    {
+      "to": "organizations",
+      "label": "delegated administrator manages member accounts of"
+    },
+    {
+      "to": "detective",
+      "label": "hands findings over for investigation to"
+    },
+    {
+      "to": "systems-manager",
+      "label": "findings create OpsItems in OpsCenter of"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "name": "CloudFront",
+  "category": "net",
+  "exams": [
+    "soa-c03"
+  ],
+  "description": "CDN caching content at hundreds of edge locations.",
+  "icon": {
+    "file": "cloudfront.svg",
+    "kind": "service",
+    "color": "#8C4FFF"
+  },
+  "links": [
+    {
+      "to": "s3",
+      "label": "caches from (origin secured with OAC + bucket policy; S3 website = custom origin)"
+    },
+    {
+      "to": "elastic-load-balancer",
+      "label": "caches from (VPC origin = private ALB/NLB; or public ALB whose SG allows edge IPs; forward AWSALB cookie for sticky sessions)"
+    },
+    {
+      "to": "s3",
+      "label": "writes access logs (and reports data) to a logging bucket"
+    },
+    {
+      "to": "ec2",
+      "label": "caches from (VPC origin = private instances; public instances need SG allowing edge IPs)"
+    },
+    {
+      "to": "cloudwatch-logs",
+      "label": "can send access logs to"
+    },
+    {
+      "to": "kinesis-data-firehose",
+      "label": "can send access logs to"
+    },
+    {
+      "to": "lambda",
+      "label": "runs Lambda@Edge functions from"
+    }
+  ]
+}

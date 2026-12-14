@@ -1,0 +1,18 @@
+node_modules/
+dist/
+# original generated images: keep them locally, publish only the cut-out WebP files
+services/*/character/src/
+# mask previews from scripts/art/mkmask.py --preview
+*-preview.png
+# local leftovers
+_to_delete/
+.DS_Store
+.idea/
+.vscode/
+__pycache__/
+*.log
+
+# local settings (e.g. PORT for npm run dev)
+.env
+# local pre-publish check
+pre-publish-check.sh

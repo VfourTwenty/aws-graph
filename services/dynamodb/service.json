@@ -1,0 +1,31 @@
+{
+  "name": "DynamoDB",
+  "category": "db",
+  "exams": [
+    "soa-c03"
+  ],
+  "description": "Serverless NoSQL key-value. On-demand/provisioned, Streams, Global Tables, PITR.",
+  "icon": {
+    "file": "dynamodb.svg",
+    "kind": "service",
+    "color": "#C925D1"
+  },
+  "links": [
+    {
+      "to": "cloudwatch-metrics",
+      "label": "sends consumed capacity & throttles to"
+    },
+    {
+      "to": "lambda",
+      "label": "Streams trigger"
+    },
+    {
+      "to": "kinesis-data-firehose",
+      "label": "can stream changes via Kinesis to"
+    },
+    {
+      "to": "s3",
+      "label": "exports table (PITR) to"
+    }
+  ]
+}

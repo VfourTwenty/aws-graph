@@ -1,0 +1,79 @@
+{
+  "name": "Route 53",
+  "category": "net",
+  "exams": [
+    "soa-c03"
+  ],
+  "description": "Authoritative DNS, domain registrar and health checks.",
+  "icon": {
+    "file": "route-53.svg",
+    "kind": "service",
+    "color": "#8C4FFF"
+  },
+  "links": [
+    {
+      "to": "elastic-load-balancer",
+      "label": "Alias record points to (works at the zone apex, follows IP changes, free)"
+    },
+    {
+      "to": "cloudfront",
+      "label": "alias record points to"
+    },
+    {
+      "to": "s3",
+      "label": "Alias record points to an S3 website (bucket named like the record; HTTP only, use CloudFront for HTTPS)"
+    },
+    {
+      "to": "cloudwatch-alarms",
+      "label": "health check can monitor (the way to health-check private resources)"
+    },
+    {
+      "to": "interface-endpoint",
+      "label": "Alias target; Resolver inbound/outbound endpoints are ENIs in your subnets"
+    },
+    {
+      "to": "global-accelerator",
+      "label": "Alias record points to"
+    },
+    {
+      "to": "elastic-beanstalk",
+      "label": "Alias record points to"
+    },
+    {
+      "to": "ec2",
+      "label": "A record to a public IP (no Alias to an EC2 DNS name); health checks need SG/firewall open to checker IPs"
+    },
+    {
+      "to": "vpc",
+      "label": "private hosted zones are associated with (needs enableDnsSupport + enableDnsHostnames; cross-account via association authorization)"
+    },
+    {
+      "to": "cloudwatch-metrics",
+      "label": "health check status published to"
+    },
+    {
+      "to": "cloudwatch-logs",
+      "label": "DNS query logs (public zones) and Resolver query logs go to"
+    },
+    {
+      "to": "kinesis-data-firehose",
+      "label": "Resolver query logs can go to"
+    },
+    {
+      "to": "site-to-site-vpn",
+      "label": "hybrid DNS: Resolver endpoints talk to on-prem DNS over"
+    },
+    {
+      "to": "direct-connect",
+      "label": "hybrid DNS: Resolver endpoints talk to on-prem DNS over"
+    },
+    {
+      "to": "acm",
+      "label": "DNS validation (CNAME record) for"
+    },
+    {
+      "to": "api-gateway",
+      "label": "A-Alias record points a custom domain to"
+    }
+  ]
+}

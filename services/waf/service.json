@@ -1,0 +1,35 @@
+{
+  "name": "WAF",
+  "category": "sec",
+  "exams": [
+    "soa-c03"
+  ],
+  "description": "Layer 7 web application firewall.",
+  "icon": {
+    "file": "waf.svg",
+    "kind": "service",
+    "color": "#DD344C"
+  },
+  "links": [
+    {
+      "to": "cloudfront",
+      "label": "protects"
+    },
+    {
+      "to": "elastic-load-balancer",
+      "label": "protects (ALB)"
+    },
+    {
+      "to": "cloudwatch-metrics",
+      "label": "sends rule metrics to"
+    },
+    {
+      "to": "s3",
+      "label": "WAF logs can be stored in (analyze with Athena)"
+    },
+    {
+      "to": "api-gateway",
+      "label": "protects (Regional web ACL)"
+    }
+  ]
+}

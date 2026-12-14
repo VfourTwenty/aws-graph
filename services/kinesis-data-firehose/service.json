@@ -1,0 +1,27 @@
+{
+  "name": "Kinesis Data Firehose",
+  "category": "analytics",
+  "exams": [
+    "soa-c03"
+  ],
+  "description": "Streams data into S3, OpenSearch, Redshift, Splunk (near real-time).",
+  "icon": {
+    "file": "kinesis-data-firehose.svg",
+    "kind": "service",
+    "color": "#8C4FFF"
+  },
+  "links": [
+    {
+      "to": "s3",
+      "label": "delivers stream data to"
+    },
+    {
+      "to": "opensearch",
+      "label": "delivers stream data to"
+    },
+    {
+      "to": "lambda",
+      "label": "invokes to transform records"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "name": "S3",
+  "category": "storage",
+  "exams": [
+    "soa-c03"
+  ],
+  "description": "Object storage with buckets in a Region.",
+  "icon": {
+    "file": "s3.svg",
+    "kind": "service",
+    "color": "#7AA116"
+  },
+  "links": [
+    {
+      "to": "cloudwatch-metrics",
+      "label": "sends storage metrics (daily), optional request metrics and RTC replication metrics to"
+    },
+    {
+      "to": "eventbridge",
+      "label": "sends all events to (advanced filtering, archive & replay)"
+    },
+    {
+      "to": "s3-glacier",
+      "label": "lifecycle rule transitions objects to (Batch Operations can restore from)"
+    },
+    {
+      "to": "sns",
+      "label": "event notification publishes to"
+    },
+    {
+      "to": "sqs",
+      "label": "event notification sends to (standard queues, not FIFO)"
+    },
+    {
+      "to": "lambda",
+      "label": "event notification invokes asynchronously (needs a Lambda resource policy; enable versioning for an event per write); Batch Operations can invoke per object"
+    },
+    {
+      "to": "s3",
+      "label": "replicates (CRR / SRR, needs versioning)"
+    },
+    {
+      "to": "s3",
+      "label": "writes server access logs (same Region, never into itself) to"
+    },
+    {
+      "to": "athena",
+      "label": "S3 Inventory reports (CSV/ORC/Parquet) are queried by"
+    },
+    {
+      "to": "cloudfront",
+      "label": "Transfer Acceleration uploads through the edge locations of"
+    }
+  ]
+}

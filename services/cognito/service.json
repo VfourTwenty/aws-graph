@@ -1,0 +1,27 @@
+{
+  "name": "Cognito",
+  "category": "sec",
+  "exams": [
+    "soa-c03"
+  ],
+  "description": "Identity pools give web / mobile app users (social login, SAML, guests) temporary AWS credentials with a set IAM role.",
+  "icon": {
+    "file": "cognito.svg",
+    "kind": "service",
+    "color": "#DD344C"
+  },
+  "links": [
+    {
+      "to": "sts",
+      "label": "identity pools get temporary AWS credentials from"
+    },
+    {
+      "to": "iam",
+      "label": "gives app users a pre-defined role from"
+    },
+    {
+      "to": "s3",
+      "label": "lets app users (social login or guests) access directly"
+    }
+  ]
+}

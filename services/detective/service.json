@@ -1,0 +1,23 @@
+{
+  "name": "Detective",
+  "category": "sec",
+  "exams": [
+    "soa-c03"
+  ],
+  "description": "Investigates the root cause of security findings.",
+  "icon": {
+    "file": "detective.svg",
+    "kind": "service",
+    "color": "#DD344C"
+  },
+  "links": [
+    {
+      "to": "cloudtrail",
+      "label": "builds its investigation graph from"
+    },
+    {
+      "to": "vpc-flow-logs",
+      "label": "builds its investigation graph from"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "S3 Glacier",
+  "category": "storage",
+  "exams": [
+    "soa-c03"
+  ],
+  "description": "Archive storage classes for S3.",
+  "icon": {
+    "file": "s3-glacier.svg",
+    "kind": "service",
+    "color": "#7AA116"
+  },
+  "links": []
+}

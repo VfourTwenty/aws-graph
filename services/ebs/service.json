@@ -1,0 +1,31 @@
+{
+  "name": "EBS",
+  "category": "storage",
+  "exams": [
+    "soa-c03"
+  ],
+  "description": "Network block volume for EC2, AZ-locked, one instance (io1/io2 Multi-Attach). gp3 / io2 / st1 / sc1; snapshots, DLM, FSR.",
+  "icon": {
+    "file": "ebs.svg",
+    "kind": "service",
+    "color": "#7AA116"
+  },
+  "links": [
+    {
+      "to": "cloudwatch-metrics",
+      "label": "sends VolumeRead/Write, BurstBalance to"
+    },
+    {
+      "to": "ec2",
+      "label": "attaches to (same AZ; io1/io2 Multi-Attach up to 16 Nitro instances)"
+    },
+    {
+      "to": "s3",
+      "label": "snapshots are stored (managed) in"
+    },
+    {
+      "to": "ami",
+      "label": "snapshots back"
+    }
+  ]
+}

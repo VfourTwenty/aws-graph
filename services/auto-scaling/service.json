@@ -1,0 +1,51 @@
+{
+  "name": "Auto Scaling",
+  "category": "compute",
+  "exams": [
+    "soa-c03"
+  ],
+  "description": "Free. Keeps EC2 between min / max via launch template; target tracking, step, scheduled, predictive; warm pools, lifecycle hooks.",
+  "icon": {
+    "file": "auto-scaling.svg",
+    "kind": "service",
+    "color": "#ED7100"
+  },
+  "links": [
+    {
+      "to": "eventbridge",
+      "label": "emits launch / terminate and lifecycle-hook events to"
+    },
+    {
+      "to": "ec2",
+      "label": "launches / terminates"
+    },
+    {
+      "to": "elastic-load-balancer",
+      "label": "registers instances with & uses health checks of"
+    },
+    {
+      "to": "ami",
+      "label": "uses (via launch template)"
+    },
+    {
+      "to": "sns",
+      "label": "sends scaling and lifecycle-hook notifications to"
+    },
+    {
+      "to": "cloudwatch-metrics",
+      "label": "sends opt-in group metrics (GroupDesiredCapacity, GroupInServiceInstances…) every minute to"
+    },
+    {
+      "to": "sqs",
+      "label": "sends lifecycle-hook notifications to"
+    },
+    {
+      "to": "aurora",
+      "label": "AWS Auto Scaling plans add / remove read replicas of"
+    },
+    {
+      "to": "dynamodb",
+      "label": "AWS Auto Scaling plans adjust RCU / WCU of"
+    }
+  ]
+}

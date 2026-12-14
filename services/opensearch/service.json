@@ -1,0 +1,14 @@
+{
+  "name": "OpenSearch",
+  "category": "analytics",
+  "exams": [
+    "soa-c03"
+  ],
+  "description": "Search + log analytics + dashboards.",
+  "icon": {
+    "file": "opensearch.svg",
+    "kind": "service",
+    "color": "#8C4FFF"
+  },
+  "links": []
+}

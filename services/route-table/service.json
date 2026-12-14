@@ -1,0 +1,31 @@
+{
+  "name": "Route Table",
+  "category": "net",
+  "exams": [
+    "soa-c03"
+  ],
+  "description": "Per-subnet routing rules (0.0.0.0/0 → IGW / NAT / TGW / endpoint).",
+  "icon": {
+    "file": "route-table.svg",
+    "kind": "resource",
+    "color": "#8C4FFF"
+  },
+  "links": [
+    {
+      "to": "subnet",
+      "label": "is associated with"
+    },
+    {
+      "to": "internet-gateway",
+      "label": "0.0.0.0/0 route to (public subnet)"
+    },
+    {
+      "to": "nat-gateway",
+      "label": "0.0.0.0/0 route to (private subnet)"
+    },
+    {
+      "to": "gateway-endpoint",
+      "label": "has prefix-list route to"
+    }
+  ]
+}

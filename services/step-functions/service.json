@@ -1,0 +1,27 @@
+{
+  "name": "Step Functions",
+  "category": "appint",
+  "exams": [
+    "soa-c03"
+  ],
+  "description": "Orchestrates workflows of Lambda/AWS service calls as state machines.",
+  "icon": {
+    "file": "step-functions.svg",
+    "kind": "service",
+    "color": "#E7157B"
+  },
+  "links": [
+    {
+      "to": "lambda",
+      "label": "orchestrates"
+    },
+    {
+      "to": "sns",
+      "label": "can publish to"
+    },
+    {
+      "to": "dynamodb",
+      "label": "can call directly"
+    }
+  ]
+}

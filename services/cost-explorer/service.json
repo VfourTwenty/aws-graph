@@ -1,0 +1,23 @@
+{
+  "name": "Cost Explorer",
+  "category": "finops",
+  "exams": [
+    "soa-c03"
+  ],
+  "description": "Visualize and forecast cost and usage.",
+  "icon": {
+    "file": "cost-explorer.svg",
+    "kind": "service",
+    "color": "#7AA116"
+  },
+  "links": [
+    {
+      "to": "organizations",
+      "label": "analyzes consolidated costs across all accounts of"
+    },
+    {
+      "to": "ec2",
+      "label": "recommends Savings Plans (alternative to RIs) for usage of"
+    }
+  ]
+}

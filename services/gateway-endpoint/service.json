@@ -1,0 +1,23 @@
+{
+  "name": "Gateway Endpoint",
+  "category": "net",
+  "exams": [
+    "soa-c03"
+  ],
+  "description": "Free private route to S3 and DynamoDB via route table entry.",
+  "icon": {
+    "file": "gateway-endpoint.svg",
+    "kind": "resource",
+    "color": "#8C4FFF"
+  },
+  "links": [
+    {
+      "to": "s3",
+      "label": "gives free private access (same VPC only; DNS Support on, public S3 DNS name, SG outbound must allow S3) to"
+    },
+    {
+      "to": "dynamodb",
+      "label": "gives private access to"
+    }
+  ]
+}

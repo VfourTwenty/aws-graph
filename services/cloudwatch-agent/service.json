@@ -1,0 +1,31 @@
+{
+  "name": "CloudWatch Agent",
+  "category": "mgmt",
+  "exams": [
+    "soa-c03"
+  ],
+  "description": "Runs on EC2/on-prem; pushes memory, disk, custom metrics + log files. Not installed by default.",
+  "icon": {
+    "file": "cloudwatch-agent.svg",
+    "kind": "resource",
+    "color": "#ED7100"
+  },
+  "links": [
+    {
+      "to": "cloudwatch-metrics",
+      "label": "pushes memory & disk-space metrics"
+    },
+    {
+      "to": "cloudwatch-logs",
+      "label": "ships OS / app log files"
+    },
+    {
+      "to": "ec2",
+      "label": "is installed on"
+    },
+    {
+      "to": "eks",
+      "label": "collects Container Insights metrics from"
+    }
+  ]
+}

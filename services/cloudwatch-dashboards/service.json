@@ -1,0 +1,14 @@
+{
+  "name": "CloudWatch Dashboards",
+  "category": "mgmt",
+  "exams": [
+    "soa-c03"
+  ],
+  "description": "Global dashboards across accounts and Regions; shareable without an AWS account; 3 free, then $3 / month.",
+  "icon": {
+    "file": "cloudwatch-dashboards.svg",
+    "kind": "resource",
+    "color": "#E7157B"
+  },
+  "links": []
+}

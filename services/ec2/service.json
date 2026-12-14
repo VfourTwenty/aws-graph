@@ -1,0 +1,31 @@
+{
+  "name": "EC2",
+  "category": "compute",
+  "exams": [
+    "soa-c03"
+  ],
+  "description": "Virtual servers in the cloud.",
+  "icon": {
+    "file": "ec2.svg",
+    "kind": "service",
+    "color": "#ED7100"
+  },
+  "links": [
+    {
+      "to": "cloudwatch-metrics",
+      "label": "sends default metrics (CPU, network, disk I/O, status checks)"
+    },
+    {
+      "to": "eventbridge",
+      "label": "emits state-change events to"
+    },
+    {
+      "to": "subnet",
+      "label": "launches into"
+    },
+    {
+      "to": "ami",
+      "label": "can be captured as"
+    }
+  ]
+}

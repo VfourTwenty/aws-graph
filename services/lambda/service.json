@@ -1,0 +1,51 @@
+{
+  "name": "Lambda",
+  "category": "compute",
+  "exams": [
+    "soa-c03"
+  ],
+  "description": "Serverless functions: event-driven, auto-scaling, max 15 min, up to 10 GB RAM (more RAM = more CPU). Pay per request + GB-second.",
+  "icon": {
+    "file": "lambda.svg",
+    "kind": "service",
+    "color": "#ED7100"
+  },
+  "links": [
+    {
+      "to": "cloudwatch-logs",
+      "label": "writes function logs to"
+    },
+    {
+      "to": "cloudwatch-metrics",
+      "label": "sends invocations / errors / duration to"
+    },
+    {
+      "to": "subnet",
+      "label": "can run inside (VPC-attached ENIs)"
+    },
+    {
+      "to": "rds-proxy",
+      "label": "connects to DB through"
+    },
+    {
+      "to": "ami",
+      "label": "calls CreateImage with reboot (EventBridge schedule) to create a consistent"
+    },
+    {
+      "to": "parameter-store",
+      "label": "reads config by path (GetParametersByPath) from"
+    },
+    {
+      "to": "s3",
+      "label": "writes results (e.g. thumbnails) to"
+    },
+    {
+      "to": "dynamodb",
+      "label": "writes metadata to"
+    },
+    {
+      "to": "sqs",
+      "label": "sends failed async invocations to (DLQ)"
+    }
+  ]
+}

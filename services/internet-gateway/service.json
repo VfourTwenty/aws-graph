@@ -1,0 +1,19 @@
+{
+  "name": "Internet Gateway",
+  "category": "net",
+  "exams": [
+    "soa-c03"
+  ],
+  "description": "Gives public subnets two-way internet access.",
+  "icon": {
+    "file": "internet-gateway.svg",
+    "kind": "resource",
+    "color": "#8C4FFF"
+  },
+  "links": [
+    {
+      "to": "vpc",
+      "label": "attaches to (one per VPC)"
+    }
+  ]
+}

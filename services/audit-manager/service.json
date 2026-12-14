@@ -1,0 +1,23 @@
+{
+  "name": "Audit Manager",
+  "category": "sec",
+  "exams": [
+    "soa-c03"
+  ],
+  "description": "Continuous compliance auditing with audit-ready reports.",
+  "icon": {
+    "file": "audit-manager.svg",
+    "kind": "service",
+    "color": "#DD344C"
+  },
+  "links": [
+    {
+      "to": "aws-config",
+      "label": "collects evidence from"
+    },
+    {
+      "to": "organizations",
+      "label": "audits accounts of"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "name": "Direct Connect",
+  "category": "net",
+  "exams": [
+    "soa-c03"
+  ],
+  "description": "Dedicated private line to AWS. Not encrypted by default.",
+  "icon": {
+    "file": "direct-connect.svg",
+    "kind": "service",
+    "color": "#8C4FFF"
+  },
+  "links": [
+    {
+      "to": "transit-gateway",
+      "label": "connects via DX Gateway to"
+    },
+    {
+      "to": "fsx",
+      "label": "lets on-prem servers mount (or Site-to-Site VPN)"
+    },
+    {
+      "to": "storage-gateway",
+      "label": "privately connects on-prem gateways (or internet, HTTPS)"
+    }
+  ]
+}

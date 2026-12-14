@@ -1,0 +1,44 @@
+name: New art
+description: Propose art for a service (or claim one to draw)
+title: "Add <Service>-chan"
+labels: ["art"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        One issue per service's art. Read the [character guide](https://github.com/VfourTwenty/aws-graph/blob/main/docs/characters.md) first.
+        Check that no open issue already covers this service, then comment on it instead.
+  - type: input
+    id: service
+    attributes:
+      label: Service
+      description: As it appears in the graph (the folder in services/)
+      placeholder: e.g. EC2 (services/ec2)
+    validations:
+      required: true
+  - type: textarea
+    id: concept
+    attributes:
+      label: Concept
+      description: Personality in one line, pose in one line, and the look (outfit, colors from the service's icon).
+    validations:
+      required: true
+  - type: textarea
+    id: traits
+    attributes:
+      label: Traits
+      description: 3–5 visible details and the fact each one encodes. These become the "Reading EC2-chan" list in the app.
+      placeholder: |
+        - Helmet with a chip → EC2 = virtual servers; pick an instance type
+        - Moon pin → Hibernate keeps RAM on the root EBS volume
+    validations:
+      required: true
+  - type: dropdown
+    id: who
+    attributes:
+      label: Who makes the art?
+      options:
+        - I'll make it and open the PR
+        - Just an idea, anyone can pick it up
+    validations:
+      required: true

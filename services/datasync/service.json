@@ -1,0 +1,27 @@
+{
+  "name": "DataSync",
+  "category": "migration",
+  "exams": [
+    "soa-c03"
+  ],
+  "description": "Scheduled data sync on-prem / other clouds ↔ S3, EFS, FSx (agent for NFS / SMB / HDFS), keeps permissions + metadata, 10 Gbps per task.",
+  "icon": {
+    "file": "datasync.svg",
+    "kind": "service",
+    "color": "#01A88D"
+  },
+  "links": [
+    {
+      "to": "s3",
+      "label": "syncs data (any storage class, incl. Glacier) into / out of"
+    },
+    {
+      "to": "efs",
+      "label": "syncs data (with permissions + metadata) into / out of"
+    },
+    {
+      "to": "fsx",
+      "label": "syncs data (Windows, Lustre, ONTAP, OpenZFS) into / out of"
+    }
+  ]
+}

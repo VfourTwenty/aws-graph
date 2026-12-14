@@ -1,0 +1,23 @@
+{
+  "name": "EC2 Image Builder",
+  "category": "compute",
+  "exams": [
+    "soa-c03"
+  ],
+  "description": "Free service that builds, tests and distributes AMIs or container images on a schedule.",
+  "icon": {
+    "file": "ec2-image-builder.svg",
+    "kind": "service",
+    "color": "#ED7100"
+  },
+  "links": [
+    {
+      "to": "ami",
+      "label": "builds, tests and distributes (multi-Region) golden"
+    },
+    {
+      "to": "ec2",
+      "label": "launches builder and test instances on"
+    }
+  ]
+}

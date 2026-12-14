@@ -1,0 +1,19 @@
+{
+  "name": "VPC Peering",
+  "category": "net",
+  "exams": [
+    "soa-c03"
+  ],
+  "description": "1:1 private link between two VPCs. Not transitive, no overlapping CIDRs.",
+  "icon": {
+    "file": "vpc-peering.svg",
+    "kind": "resource",
+    "color": "#8C4FFF"
+  },
+  "links": [
+    {
+      "to": "vpc",
+      "label": "connects two (non-transitive)"
+    }
+  ]
+}

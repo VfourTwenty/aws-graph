@@ -1,0 +1,51 @@
+{
+  "name": "Athena",
+  "category": "analytics",
+  "exams": [
+    "soa-c03"
+  ],
+  "description": "Serverless SQL queries over data in S3.",
+  "icon": {
+    "file": "athena.svg",
+    "kind": "service",
+    "color": "#8C4FFF"
+  },
+  "links": [
+    {
+      "to": "cloudtrail",
+      "label": "queries trail logs (in S3) of"
+    },
+    {
+      "to": "vpc-flow-logs",
+      "label": "queries (in S3)"
+    },
+    {
+      "to": "s3",
+      "label": "runs SQL over data in"
+    },
+    {
+      "to": "lambda",
+      "label": "Federated Query runs data-source connectors on"
+    },
+    {
+      "to": "dynamodb",
+      "label": "Federated Query (Lambda connector) queries"
+    },
+    {
+      "to": "cloudwatch-logs",
+      "label": "Federated Query (Lambda connector) queries"
+    },
+    {
+      "to": "elastic-load-balancer",
+      "label": "queries access logs (in S3) of"
+    },
+    {
+      "to": "cost-usage-report",
+      "label": "queries (in S3)"
+    },
+    {
+      "to": "aws-config",
+      "label": "queries configuration data (in S3) of"
+    }
+  ]
+}

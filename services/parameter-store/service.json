@@ -1,0 +1,31 @@
+{
+  "name": "Parameter Store",
+  "category": "mgmt",
+  "exams": [
+    "soa-c03"
+  ],
+  "description": "Hierarchical config / secret storage in SSM, KMS optional, no rotation. Standard (4 KB, free) or Advanced (8 KB, TTL policies).",
+  "icon": {
+    "file": "parameter-store.svg",
+    "kind": "resource",
+    "color": "#E7157B"
+  },
+  "links": [
+    {
+      "to": "cloudwatch-agent",
+      "label": "stores agent config file for"
+    },
+    {
+      "to": "secrets-manager",
+      "label": "can read secrets of (via the Parameter Store API)"
+    },
+    {
+      "to": "systems-manager",
+      "label": "is a capability of"
+    },
+    {
+      "to": "eventbridge",
+      "label": "sends parameter-policy notifications (expiration, no change) to"
+    }
+  ]
+}

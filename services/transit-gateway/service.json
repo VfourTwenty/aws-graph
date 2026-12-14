@@ -1,0 +1,19 @@
+{
+  "name": "Transit Gateway",
+  "category": "net",
+  "exams": [
+    "soa-c03"
+  ],
+  "description": "Hub-and-spoke router for many VPCs + VPN + Direct Connect. Transitive routing.",
+  "icon": {
+    "file": "transit-gateway.svg",
+    "kind": "service",
+    "color": "#8C4FFF"
+  },
+  "links": [
+    {
+      "to": "vpc",
+      "label": "connects many (transitive)"
+    }
+  ]
+}

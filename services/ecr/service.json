@@ -1,0 +1,14 @@
+{
+  "name": "ECR",
+  "category": "containers",
+  "exams": [
+    "soa-c03"
+  ],
+  "description": "Elastic Container Registry for Docker / OCI images.",
+  "icon": {
+    "file": "ecr.svg",
+    "kind": "service",
+    "color": "#ED7100"
+  },
+  "links": []
+}

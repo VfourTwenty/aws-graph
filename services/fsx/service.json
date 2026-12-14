@@ -1,0 +1,23 @@
+{
+  "name": "FSx",
+  "category": "storage",
+  "exams": [
+    "soa-c03"
+  ],
+  "description": "Managed third-party file systems: Windows, Lustre, ONTAP, OpenZFS.",
+  "icon": {
+    "file": "fsx.svg",
+    "kind": "service",
+    "color": "#7AA116"
+  },
+  "links": [
+    {
+      "to": "ec2",
+      "label": "is mounted (SMB / Lustre) by"
+    },
+    {
+      "to": "s3",
+      "label": "Lustre reads S3 as a file system and writes results back to; Windows FS backs up daily to"
+    }
+  ]
+}

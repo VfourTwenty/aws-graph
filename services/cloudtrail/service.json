@@ -1,0 +1,31 @@
+{
+  "name": "CloudTrail",
+  "category": "mgmt",
+  "exams": [
+    "soa-c03"
+  ],
+  "description": "Records API calls: management events on by default, data events opt-in, Insights for anomalies; 90 days, then S3 + Athena; ~15 min delay.",
+  "icon": {
+    "file": "cloudtrail.svg",
+    "kind": "service",
+    "color": "#E7157B"
+  },
+  "links": [
+    {
+      "to": "eventbridge",
+      "label": "delivers API-call events (within ~15 min) to"
+    },
+    {
+      "to": "s3",
+      "label": "delivers trail log files to"
+    },
+    {
+      "to": "cloudwatch-logs",
+      "label": "can send trail events to"
+    },
+    {
+      "to": "session-manager",
+      "label": "records StartSession events of"
+    }
+  ]
+}

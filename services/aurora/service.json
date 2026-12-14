@@ -1,0 +1,27 @@
+{
+  "name": "Aurora",
+  "category": "db",
+  "exams": [
+    "soa-c03"
+  ],
+  "description": "AWS cloud-native MySQL/Postgres: 6 copies across 3 AZs, up to 15 replicas, failover < 30 s, Serverless, Global Database, Backtrack.",
+  "icon": {
+    "file": "aurora.svg",
+    "kind": "service",
+    "color": "#C925D1"
+  },
+  "links": [
+    {
+      "to": "cloudwatch-logs",
+      "label": "publishes logs to"
+    },
+    {
+      "to": "aurora",
+      "label": "Global Database replicates (< 1 s) to secondary Regions of"
+    },
+    {
+      "to": "cloudwatch-metrics",
+      "label": "sends AuroraReplicaLag, DatabaseConnections, InsertLatency to"
+    }
+  ]
+}
