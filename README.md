@@ -1,6 +1,6 @@
 # AWS Graph
 
-A 3D map of AWS services and how they connect. Click a service to see what it sends to, receives from and depends on, with short study notes, the exams it is on, and an animated character whose look encodes a few key facts about it.
+A 3D map of AWS services and how they connect + anime character/scenes that embody key service properties. Click a service to see what it sends to, receives from and depends on, with short study notes, the exams it is on, and an animated character whose look encodes a few key facts about it.
 
 It started as my study aid for the **AWS Certified CloudOps Engineer – Associate (SOA-C03)** exam, so that is where the coverage is today: ~90 services, every one tagged `soa-c03`. The graph itself is not limited to one exam. Services carry exam tags, the filter panel switches between "All services" and a single exam, and services from other exams (or no exam) are welcome.
 
