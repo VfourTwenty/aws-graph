@@ -1,0 +1,32 @@
+{
+  "name": "S3-chan",
+  "accent": "#b5d35a",
+  "full": {
+    "image": "full.webp",
+    "mask": "full-mask.webp",
+    "pivotY": 418,
+    "hairAmp": 1
+  },
+  "traits": [
+    {
+      "detail": "Laptop backpack with \"S3\"",
+      "meaning": "object storage; buckets live in one Region"
+    },
+    {
+      "detail": "Luggage tags",
+      "meaning": "object key = the full path; \"folders\" are just prefixes"
+    },
+    {
+      "detail": "Hourglass + ice crystal",
+      "meaning": "lifecycle rules: Standard → IA → Glacier"
+    },
+    {
+      "detail": "Padlock on the zipper",
+      "meaning": "Block Public Access / Object Lock (WORM)"
+    },
+    {
+      "detail": "Glasses",
+      "meaning": "the careful archivist: versioning keeps every old version"
+    }
+  ]
+}
