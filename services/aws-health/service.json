@@ -1,0 +1,31 @@
+{
+  "name": "AWS Health",
+  "category": "mgmt",
+  "exams": [
+    "soa-c03"
+  ],
+  "description": "Dashboard of AWS service events and events affecting your resources.",
+  "icon": {
+    "file": "aws-health.svg",
+    "kind": "service",
+    "color": "#E7157B"
+  },
+  "links": [
+    {
+      "to": "eventbridge",
+      "label": "emits health events to"
+    },
+    {
+      "to": "sns",
+      "label": "notifies (via EventBridge) through"
+    },
+    {
+      "to": "lambda",
+      "label": "drives auto-remediation (via EventBridge), e.g. delete exposed access keys"
+    },
+    {
+      "to": "ec2",
+      "label": "alerts on scheduled retirement / maintenance of"
+    }
+  ]
+}
