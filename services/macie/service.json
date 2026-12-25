@@ -1,0 +1,27 @@
+{
+  "name": "Macie",
+  "category": "sec",
+  "exams": [
+    "soa-c03"
+  ],
+  "description": "Discovers sensitive data (PII) in S3 with ML + pattern matching.",
+  "icon": {
+    "file": "macie.svg",
+    "kind": "service",
+    "color": "#DD344C"
+  },
+  "links": [
+    {
+      "to": "s3",
+      "label": "scans for PII"
+    },
+    {
+      "to": "eventbridge",
+      "label": "sends alerts to"
+    },
+    {
+      "to": "security-hub",
+      "label": "sends findings to"
+    }
+  ]
+}

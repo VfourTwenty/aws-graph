@@ -1,0 +1,35 @@
+{
+  "name": "Macie-chan",
+  "accent": "#ff5a6e",
+  "full": {
+    "image": "full.webp",
+    "mask": "full-mask.webp",
+    "pivotY": 0,
+    "hairAmp": 1.3
+  },
+  "bust": {
+    "image": "bust.webp",
+    "mask": "bust-mask.webp",
+    "pivotY": 0,
+    "hairAmp": 1.3,
+    "charmMode": "float"
+  },
+  "traits": [
+    {
+      "detail": "Curious \"hmm… smells like PII\" smile",
+      "meaning": "discovers sensitive data in S3 buckets with machine learning and pattern matching – fully managed, nothing to install"
+    },
+    {
+      "detail": "Redacted ID cards in her pocket",
+      "meaning": "PII – names, IDs, card numbers – found and flagged; findings go to EventBridge (alerts, automation) and to Security Hub"
+    },
+    {
+      "detail": "Striped butterfly on her nose (bust)",
+      "meaning": "the Macie icon – she has caught something sensitive"
+    },
+    {
+      "detail": "Red jacket + hex patch",
+      "meaning": "part of the security family: Macie = sensitive data in S3, GuardDuty = threats from logs, Inspector = vulnerabilities in EC2 / ECR / Lambda"
+    }
+  ]
+}
