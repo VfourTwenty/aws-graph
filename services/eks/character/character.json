@@ -1,0 +1,42 @@
+{
+  "name": "EKS-chan",
+  "accent": "#ff9a3d",
+  "full": {
+    "image": "full.webp",
+    "mask": "full-mask.webp",
+    "pivotY": 0,
+    "hairAmp": 1.5
+  },
+  "bust": {
+    "image": "bust.webp",
+    "mask": "bust-mask.webp",
+    "pivotY": 0,
+    "hairAmp": 1.3
+  },
+  "traits": [
+    {
+      "detail": "Blue ship's wheel (helm)",
+      "meaning": "Kubernetes: open source and cloud-agnostic, she can sail any sea – pick EKS to migrate existing Kubernetes (on-prem or another cloud) to AWS; ECS is the AWS-native alternative"
+    },
+    {
+      "detail": "Steering through a storm",
+      "meaning": "more to run than ECS: node groups (managed / self-managed / Fargate, On-Demand or Spot), CSI storage (EBS, EFS, FSx), upgrades – review Upgrade Insights → control plane → nodes"
+    },
+    {
+      "detail": "Captain's logbook",
+      "meaning": "control plane logs to CloudWatch Logs – pick the types: api, audit, authenticator, controllerManager, scheduler; node/pod logs via Fluent Bit, Container Insights"
+    },
+    {
+      "detail": "Carpenter's hammer",
+      "meaning": "Karpenter: right-sized nodes in under a minute; EKS Auto Mode = AWS-managed Karpenter; Cluster Autoscaler = same-size nodes via ASGs"
+    },
+    {
+      "detail": "Brass spyglass",
+      "meaning": "EKS Cluster Insights: configuration and upgrade insights spot problems ahead"
+    },
+    {
+      "detail": "Pointing ahead",
+      "meaning": "one EKS cluster per Region; Managed Prometheus + Grafana watch its metrics"
+    }
+  ]
+}
