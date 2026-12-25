@@ -1,0 +1,34 @@
+{
+  "name": "Detective-chan",
+  "accent": "#ff5a6e",
+  "full": {
+    "image": "full.webp",
+    "mask": "full-mask.webp",
+    "pivotY": 0,
+    "hairAmp": 1.3
+  },
+  "bust": {
+    "image": "bust.webp",
+    "mask": "bust-mask.webp",
+    "pivotY": 0,
+    "hairAmp": 1.3
+  },
+  "traits": [
+    {
+      "detail": "Sherlock coat, deerstalker and cane",
+      "meaning": "investigates the root cause of security findings – it explains what happened, it doesn't detect it"
+    },
+    {
+      "detail": "Magnifying glass + one giant eye (bust)",
+      "meaning": "the Detective icon: looks closer – builds a linked, visual graph of activity from CloudTrail, VPC Flow Logs and GuardDuty findings"
+    },
+    {
+      "detail": "Calm knowing smile (full body)",
+      "meaning": "no panic at an alert: follow the thread back to the origin"
+    },
+    {
+      "detail": "Red lining + hex patch",
+      "meaning": "security family: GuardDuty detects threats, Security Hub aggregates findings, Detective investigates them – you open it from Security Hub or GuardDuty"
+    }
+  ]
+}
