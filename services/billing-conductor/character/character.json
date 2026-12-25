@@ -1,0 +1,50 @@
+{
+  "name": "Billing-chan",
+  "accent": "#b5d35a",
+  "full": {
+    "image": "full.webp",
+    "mask": "full-mask.webp",
+    "pivotY": 152,
+    "hairAmp": 1.3
+  },
+  "bust": {
+    "image": "bust.webp",
+    "mask": "bust-mask.webp",
+    "pivotY": 1100,
+    "hairAmp": 1.4
+  },
+  "traits": [
+    {
+      "detail": "\"Time to pay your bill, darling\" smile",
+      "meaning": "chargeback / showback: a reseller or a central finance team groups accounts into billing groups (mutually exclusive) and hands each group its own bill"
+    },
+    {
+      "detail": "Two bills pinned to her whiteboard (full body)",
+      "meaning": "each billing group gets its own pro forma bill, built from its own pricing plan and custom line items"
+    },
+    {
+      "detail": "The bill she taps (bust)",
+      "meaning": "pro forma means the same usage priced with your rules; Billing Conductor has no effect on the actual AWS bill"
+    },
+    {
+      "detail": "Solid line above the dashed one (full body)",
+      "meaning": "billing group margin: what the group is charged vs what AWS charges for it; it can even go negative, depending on the pricing plan and custom line items"
+    },
+    {
+      "detail": "Price-tag earrings",
+      "meaning": "pricing rules (global, billing entity, service or SKU-specific) set markups or discounts on public on-demand rates; collected into a pricing plan per billing group"
+    },
+    {
+      "detail": "Receipt tape",
+      "meaning": "custom line items: fees or credits (flat or a percentage, e.g. a shared support fee) added to a group's pro forma bill, plus a pro forma Cost and Usage Report per group"
+    },
+    {
+      "detail": "Gold coin clip",
+      "meaning": "credits are left out of the pro forma bill: you decide where they go with a credit custom line item"
+    },
+    {
+      "detail": "Red bell",
+      "meaning": "accounts in a billing group see their pro forma costs in Cost Explorer and can set AWS Budgets alerts on them"
+    }
+  ]
+}

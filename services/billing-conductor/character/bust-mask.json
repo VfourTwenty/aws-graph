@@ -1,0 +1,10 @@
+{
+ "HAIR_MODE": "olive",
+ "HAIR_Y": 770,
+ "ROOT": [570, 40, 110, 420],
+ "FX": 545, "FY": 520, "FRX": 185, "FRY": 150,
+ "EXCL": [[455, 760, 670, 1170], [10, 600, 385, 1100], [640, 180, 740, 290]],
+ "CB": [70, 1100, 295, 1481],
+ "GB": [645, 185, 735, 285],
+ "_note": "Recorded from the original build (Nov 2026). The sleeve cuff inside the charm box ([60-100, 1095-1150]) was zeroed by hand afterwards."
+}
