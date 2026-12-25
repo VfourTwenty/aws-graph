@@ -1,0 +1,42 @@
+{
+  "name": "ECR-chan",
+  "accent": "#ff9a3d",
+  "full": {
+    "image": "full.webp",
+    "mask": "full-mask.webp",
+    "pivotY": 560,
+    "hairAmp": 1.2
+  },
+  "bust": {
+    "image": "bust.webp",
+    "mask": "bust-mask.webp",
+    "pivotY": 895,
+    "hairAmp": 1.2
+  },
+  "traits": [
+    {
+      "detail": "Shelves of stacked containers",
+      "meaning": "a container image registry: repositories of Docker / OCI images that ECS and EKS pull (with the EC2 instance profile or task execution role)"
+    },
+    {
+      "detail": "Tag on every container",
+      "meaning": "image tags; tag immutability (repository setting, default MUTABLE) stops a tag like v1.2 from being overwritten"
+    },
+    {
+      "detail": "Checklist with one red X",
+      "meaning": "image scanning: basic, or enhanced with Amazon Inspector – finds vulnerable images"
+    },
+    {
+      "detail": "Crate of dusty boxes with red crosses",
+      "meaning": "lifecycle policies expire (or archive) old / untagged images automatically, within 24 h of matching"
+    },
+    {
+      "detail": "Ring of keys",
+      "meaning": "access through IAM – who may push and pull images"
+    },
+    {
+      "detail": "Round glasses like S3-chan",
+      "meaning": "the calm bookkeeper of the container sisters: EKS sails, ECS runs the fleet, ECR keeps the inventory"
+    }
+  ]
+}
