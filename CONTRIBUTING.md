@@ -8,7 +8,7 @@ Every service and every character gets its own issue, so nobody works on the sam
 
 1. Check the [tracker](../../issues?q=is%3Aissue+label%3Atracker) (pinned in Issues): it lists every service, its art and any open issue for it. Then look for an open issue for it ([art](../../issues?q=is%3Aissue+label%3Aart), [new service](../../issues?q=is%3Aissue+label%3A%22new+service%22)). If there is one, comment that you're taking it.
 2. Otherwise open one with the **New art**, **New service** or **Fix or improve** form.
-3. Your PR closes it: put `Closes #<number>` at the top of the PR description.
+3. Your PR closes it: put `Closes #<number>` at the top of the PR description. If it only does part of the issue (for example the full-body art, with the bust still to come), write `Refs #<number>` instead: the PR is linked and the issue stays open.
 
 Small fixes (a typo, a broken link) can skip the issue.
 

@@ -1,6 +1,6 @@
 <!-- One service or one character per PR keeps reviews quick. -->
 
-Closes #<!-- issue number -->
+Closes #<!-- issue number. Does only part of it (e.g. full body, bust later)? Write Refs #N instead, so the issue stays open -->
 
 **What this adds or changes**
 
