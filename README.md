@@ -1,17 +1,19 @@
 # AWS Graph
 
+![AWS Graph demo: the 3D service graph slowly drifting, with service names and connections](docs/demo.gif)
+
 A 3D map of AWS services and how they connect + anime character/scenes that embody key service properties. Click a service to see what it sends to, receives from and depends on, with short study notes, the exams it is on, and an animated character whose look encodes a few key facts about it.
 
-It started as my study aid for the **AWS Certified CloudOps Engineer – Associate (SOA-C03)** exam, so that is where the coverage is today: ~90 services, every one tagged `soa-c03`. The graph itself is not limited to one exam. Services carry exam tags, the filter panel switches between "All services" and a single exam, and services from other exams (or no exam) are welcome.
+It started as my study aid for the **AWS Certified CloudOps Engineer – Associate (SOA-C03)** exam, so that is where the coverage is today: ~90 services, every one tagged `soa-c03`. The graph itself is not limited to one exam. Services carry exam tags, the Tags section of the filter panel switches between "All services" and a single exam, and services from other exams (or no exam) are welcome.
 
-**Live site:** _add the GitHub Pages URL here after the first deploy_
+**Live site:** https://vfourtwenty.github.io/aws-graph/ · **Tracker:** [services & art](https://github.com/VfourTwenty/aws-graph/issues/1)
 
 ## Using it
 
 - Click a service to highlight its connections (orange = it acts on others, blue = others act on it). Hover a line to read it.
 - The ↗ button next to the name opens the service page: full-body character, a focused map of its connections, and the notes.
 - Drag to rotate, scroll to zoom, **Shift + scroll** (or Shift + drag with the mouse wheel pressed) to slide the view like a canvas.
-- `/` or Ctrl/Cmd+K searches, the funnel button filters by exam and category, Esc goes back.
+- `/` or Ctrl/Cmd+K searches, the funnel button filters by tag and category, Esc goes back.
 - Links are shareable: `#s3` selects S3, `#about-s3` opens its page.
 
 ## Run it locally
@@ -47,7 +49,7 @@ Everything about one service lives in its own folder, so adding a service or a c
 
 ## Contributing
 
-Character art is the part I most hope people will help with, and new services, links and note fixes are just as welcome. The [tracker](../../issues?q=is%3Aissue+label%3Atracker) (pinned in Issues) shows which services have art and which are taken. Start with [CONTRIBUTING.md](CONTRIBUTING.md) and the [character guide](docs/characters.md).
+Character art is the part I most hope people will help with, and new services, links and note fixes are just as welcome. The [tracker](https://github.com/VfourTwenty/aws-graph/issues/1) (pinned in Issues) shows which services have art and which are taken. Start with [CONTRIBUTING.md](CONTRIBUTING.md) and the [character guide](docs/characters.md).
 
 ## Sources and credits
 
