@@ -1,0 +1,50 @@
+{
+  "name": "KMS-chan",
+  "accent": "#ff5a6e",
+  "full": {
+    "image": "full.webp",
+    "mask": "full-mask.webp",
+    "pivotY": 700,
+    "hairAmp": 1.2
+  },
+  "bust": {
+    "image": "bust.webp",
+    "mask": "bust-mask.webp",
+    "pivotY": 1170,
+    "hairAmp": 1.2
+  },
+  "traits": [
+    {
+      "detail": "A key for every lock, sewn into her coat (full body)",
+      "meaning": "one place for the keys of most AWS services: EBS, S3 (SSE-KMS), RDS, CloudWatch Logs, CloudTrail… AWS owned keys (free, defaults like SSE-S3), AWS managed keys (free, aws/ebs, aws/rds…) and customer managed keys ($1/month + API calls)"
+    },
+    {
+      "detail": "Smug \"I hold every key\" smile",
+      "meaning": "a symmetric key (AES-256) never leaves KMS unencrypted: services and apps call the KMS API to encrypt and decrypt; with an asymmetric key (RSA / ECC) only the public key can be downloaded"
+    },
+    {
+      "detail": "Gold key chained to her belt",
+      "meaning": "key policy: every key has one, and without it nobody gets access; the default policy gives the whole account (root) access, a custom policy grants specific users, roles or other accounts (cross-account)"
+    },
+    {
+      "detail": "Hourglass on the chain",
+      "meaning": "time rules: automatic rotation every 90–2560 days (default 365, same key ID; AWS managed keys yearly), or on demand; deletion waits 7–30 days (pending deletion) – disable the key if unsure"
+    },
+    {
+      "detail": "Small key ring with a paper tag",
+      "meaning": "aliases: manual rotation creates a new key with a new key ID, so point the alias at it and the app never notices"
+    },
+    {
+      "detail": "Magnifying glass and pocket notes in her coat (full body)",
+      "meaning": "every use of a key is logged in CloudTrail; alert on use of a key pending deletion with a CloudWatch Logs metric filter → alarm → SNS"
+    },
+    {
+      "detail": "Ring of old keys held up by her face (bust)",
+      "meaning": "Multi-Region keys: identical copies (same key ID and material) in several Regions, a primary plus replicas – encrypt in one Region, decrypt in another"
+    },
+    {
+      "detail": "Red streaks and red coat lining",
+      "meaning": "security family (AWS Security red): IAM decides who may call KMS, the key policy decides who may use the key"
+    }
+  ]
+}
