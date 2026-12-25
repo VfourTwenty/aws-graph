@@ -1,0 +1,38 @@
+{
+  "name": "EBS-chan",
+  "accent": "#b5d35a",
+  "full": {
+    "image": "full.webp",
+    "mask": "full-mask.webp",
+    "pivotY": 0,
+    "hairAmp": 1.1
+  },
+  "bust": {
+    "image": "bust.webp",
+    "mask": "bust-mask.webp",
+    "pivotY": 0,
+    "hairAmp": 1.1
+  },
+  "traits": [
+    {
+      "detail": "Hugging one EC2-chan, one cable",
+      "meaning": "a network drive attached to ONE instance at a time (detach and reattach anytime); exception: io1/io2 Multi-Attach to up to 16 instances in the same AZ"
+    },
+    {
+      "detail": "One floor tile",
+      "meaning": "locked to one AZ – to move a volume, snapshot it and restore/copy in another AZ or Region"
+    },
+    {
+      "detail": "Instant camera + photo of EC2-chan",
+      "meaning": "snapshots: incremental backups stored in S3; FSR, Archive tier, Recycle Bin, DLM automation"
+    },
+    {
+      "detail": "Dial on her belt",
+      "meaning": "volume types: gp2/gp3 (general SSD), io1/io2 (provisioned IOPS), st1/sc1 (HDD, never boot); provisioned size and IOPS – you pay for what you provision"
+    },
+    {
+      "detail": "Short tidy ponytail, zipped-up jacket",
+      "meaning": "fixed, provisioned capacity – the quiet, attached twin (vs EFS-chan)"
+    }
+  ]
+}
