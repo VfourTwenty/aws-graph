@@ -1,6 +1,6 @@
 """Build the RGB sway mask for a character image (R = hair sway, G = swinging charms, B = glasses glint).
 Usage: python3 scripts/art/mkmask.py services/s3/character/full.webp services/s3/character/full-mask.webp '{"HAIR_Y":190,"HAIR_TOP":15,"FX":142,"FY":135,"FRX":48,"FRY":34,"CB":[145,436,226,528],"GB":[86,112,186,150]}'
-Params (pixels in the cropped PNG): HAIR_MODE = green|olive|dark|lavender|violet|red|purple|lime|pale|orange|all, CB_FULL = true to move the whole charm box as one piece, ROOT = [x,y,start,length] radial sway falloff (optional; ROOTS = list of them for multi-character scenes), EXCL = [[x1,y1,x2,y2],...] boxes excluded from hair (optional; EXCL_KEEP_WARM = true keeps orange/gold hair inside them), HAIR_Y = hair lower limit, HAIR_TOP = where sway starts, FX/FY/FRX/FRY = face ellipse excluded from sway,
+Params (pixels in the cropped PNG): HAIR_AREA = list of polygons [[x,y],...] the hair stays inside (use when hair and clothes share a color), GB_METAL = true to glint only on gold/silver pixels in GB, HAIR_MODE = green|olive|dark|lavender|violet|red|purple|lime|pale|orange|all, CB_FULL = true to move the whole charm box as one piece, ROOT = [x,y,start,length] radial sway falloff (optional; ROOTS = list of them for multi-character scenes), EXCL = [[x1,y1,x2,y2],...] boxes excluded from hair (optional; EXCL_KEEP_WARM = true keeps orange/gold hair inside them), HAIR_Y = hair lower limit, HAIR_TOP = where sway starts, FX/FY/FRX/FRY = face ellipse excluded from sway,
 CB = charm box [x1,y1,x2,y2], GB = glasses box. Set the charm pivot (pivotY) in character.json.
 The 3rd argument can also be a path to a .json file with the params. Inline params are saved next to the mask
 (full-mask.webp -> full-mask.json) so anyone can re-run or tweak them later.
@@ -46,6 +46,11 @@ elif mode=='lavender':   # light purple hair: blue-dominant, moderately saturate
     hair=(b>g+0.06)&(r>g)&(mx>0.6)&(sat>0.08)&(sat<0.5)&(al>0.5)&(Y<HAIR_Y)
 else:                  # green hair
     hair=(g>r+0.05)&(g>=b-0.05)&(mx>0.45)&(sat>0.12)&(al>0.5)&(Y<HAIR_Y)
+if 'HAIR_AREA' in globals():   # polygons [[x,y],...] around the hair: nothing outside them sways (hair and clothes share a color)
+    from PIL import ImageDraw
+    area=Image.new('L',(W,H),0); dr=ImageDraw.Draw(area)
+    for poly in HAIR_AREA: dr.polygon([tuple(pt) for pt in poly], fill=1)
+    hair&=np.array(area).astype(bool)
 hair&=~(((X-FX)/FRX)**2+((Y-FY)/FRY)**2<1)
 warm=(g>0.3)&(g>0.35*r)   # orange/gold hair tips; kept inside EXCL boxes when EXCL_KEEP_WARM is set
 for x1,y1,x2,y2 in globals().get('EXCL',[]):  # optional boxes to keep still (e.g. a collar the hair test picks up)
@@ -66,6 +71,9 @@ else:
     ch=box&(al>0.5)&((mx>0.33)|(sat>0.35))&~bag
 G=blur(ch,3,2)
 B=blur(((X>=GB[0])&(X<=GB[2])&(Y>=GB[1])&(Y<=GB[3])),0,3)
+if globals().get('GB_METAL'):   # glint only on metal (gold / silver) inside the box, not on skin or gloves next to it
+    metal=(al>0.5)&(((r>b+0.12)&(r>=g)&(sat>0.3)&(mx>0.45)&(g>0.35))|((sat<0.12)&(mx>0.55)))
+    B=B*blur(metal,3,1.5)
 out=(np.dstack([R,G,B]).clip(0,1)*255).astype('uint8')
 img=Image.fromarray(out,'RGB')
 img.save(dst,'WEBP',lossless=True,method=6) if dst.lower().endswith('.webp') else img.save(dst)   # masks must stay lossless

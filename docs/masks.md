@@ -49,6 +49,10 @@ Tick "Without mask" in the PR.
 
    Optional: `EXCL` (boxes to keep still, e.g. a collar the same color as the hair), `ROOT` `[x, y, start, length]` (sway grows with distance from the hair root, good for long flowing hair), `CB_FULL: true` (the whole charm box moves as one piece). All params are described at the top of `mkmask.py`.
 
+   **When the hair and the clothes share a color** (dark hair and a dark coat, red streaks and a red lining), no color rule can tell them apart, and `EXCL` boxes cut straight through the hair. Use `HAIR_MODE: "all"` with `HAIR_AREA`: one or more polygons `[[x, y], …]` drawn around the hair; nothing outside them sways. Draw the outline loosely around the hair, but keep collars, shoulders and the neckline outside it. `services/kms/character/full-mask.json` is an example.
+
+   **Glint on something other than glasses** (keys, a buckle, a badge): set `GB` around it and add `GB_METAL: true`, so only gold and silver pixels in the box catch the light, not the skin or gloves next to them.
+
 2. Run it with `--preview`:
 
    ```sh
